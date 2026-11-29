@@ -1,5 +1,1102 @@
 window.REPORTS = [
  {
+  "date": "2026-11-30",
+  "dataAsOf": "2026-11-27",
+  "headline": "Thứ Hai 30/11: tuần 27/11 BDI 3.137 (+8,25% tuần, phân vị 96 trong 5 năm), BDTI 5.109; Aframax tách hướng — TD25 147.489 (−22%) trong khi TD7 239.651 (+12%), TD19 165.755 (+9%); MR TC14 bật 44.771 (+89%); Houthi dọa đánh cảng Biển Đỏ của Ả Rập Xê Út (Jeddah); orderbook toàn ngành kỷ lục, tàu dầu thô 29,2% đội tàu.",
+  "summary": [
+   "Số liệu build.py (errors rỗng, phiên 27/11): BDI 3.137 (+8,25% so 20/11; tradingeconomics 3.137, khớp); BCI 5.023 (+11,57%); BPI 2.315 (+8,18%); BSI 1.818 (+0,44%); BHSI 1.087 (+1,40%); BDTI 5.109 (+0,55%); BCTI 2.478 (−3,99%). HSN ghi BDI +4,6% tuần (cùng nguồn Trading Economics): lệch với Advanced/build.py (+8,25%), số trong bản tin theo build.py.",
+   "Tàu dầu (Affinity 27/11, TCE Baltic): TD3C VLCC 1.101.386; TD7 Aframax Bắc Âu 239.651 (214.162); TD19 Địa Trung Hải 165.755 (152.102); TD25 USG–Cont 147.489 (188.145, WS giảm 115 điểm đến thứ Tư); TD26 318.747. Tàu sản phẩm: TC14 44.771 (23.650), TC2 10.694 (10.511), TC7 32.806 (42.012), TC5 207.155; Handy bi quan (30kt WS 320, −80 điểm từ thứ Hai).",
+   "An ninh: Mỹ bắn tê liệt tàu Pacific Archer rời Bandar Abbas (CENTCOM, 29/11), cố vấn Iran nói sẽ giữ Hormuz đóng; Vortexa: lượt tàu dầu/LNG qua Hormuz >26/ngày (TB 7 ngày đến 19/11) so <25 ở ≥2/3 số ngày tháng 10, chi phí vận chuyển và bảo hiểm 'gần mức thời chiến'. Houthi (29/11) dọa tấn công cảng Biển Đỏ của Ả Rập Xê Út gồm Jeddah, yêu cầu tàu rời cảng.",
+   "Cung tàu: Banchero Costa (28/11) orderbook toàn ngành cuối T10 172,3 triệu CGT, kỷ lục; LPG 40,8% đội tàu, tàu dầu thô 29,2% (từ 15,0%); giao 2028 61,3 triệu CGT. Hàng rời: Capesize/Panamax kéo BDI, Supramax Atlantic 31.500–39.000 USD/ngày; nhưng hot metal Trung Quốc thấp nhất 8 tháng, 7 tuần giảm liên tiếp.",
+   "Mua bán: MR2 Kobe & Tokyo (2009, 17 tuổi) 27,5 triệu mỗi tàu; Supramax Jin Bi (2012) 17,8 triệu; Handysize Christina (2011) 11,55 triệu. Không mở được số mới cho hóa chất, VLGC và PVT (xem gaps)."
+  ],
+  "pvt": [
+   {
+    "seg": "Dầu thô Aframax (4 tàu)",
+    "signal": "flat",
+    "text": "TD7 239.651, TD19 165.755, TD25 147.489 (−22% tuần) — vẫn gấp 3,7–6 lần mốc TC dầu thô 2025 của PVT (30.000–40.000) nhưng USG đã quay đầu giảm; Kpler: Aframax USG–UKC trả phụ trội so Suezmax, cạnh tranh Suezmax có thể chặn đà tăng. Chưa có số định hạn Aframax mới (Fearnleys thứ Tư 02/12); tái ký 2027 phụ thuộc kỳ hạn, không phải spot."
+   },
+   {
+    "seg": "Dầu SP / MR (8 tàu)",
+    "signal": "up",
+    "text": "TC14 44.771 (+89%) nhờ 16 MR NWE được thuê trong 2 ngày đầu tuần; TC7 Singapore–ECA 32.806 (−22%); Kpler: TC14 vẫn thấp hơn 40% so đầu tháng. MR2 2009 bán 27,5 triệu/tàu, cùng tuổi tàu PVT hay mua. Nhưng 4 MR đóng mới 50 triệu/tàu được bán lại (giao 11/2027–11/2028): nguồn cung MR giữ nguyên rủi ro."
+   },
+   {
+    "seg": "Hóa chất (19 tàu)",
+    "signal": "na",
+    "text": "Không mở được số cước hóa chất mới tuần này (ICIS/Odfjell/Stolt). Cước MR sản phẩm tăng làm giảm lượng tàu swing quay lại hóa chất (nhận định từ kết quả tìm kiếm Odfjell Q3, chưa mở trang gốc)."
+   },
+   {
+    "seg": "LPG (22 tàu, trong đó 2 VLGC)",
+    "signal": "down",
+    "text": "Orderbook LPG 40,8% đội tàu (Banchero Costa 28/11), giao 15,7% đội tàu năm 2027: bất lợi cho VLGC (2 tàu PVT); tàu LPG nhỏ không nằm trong con số này. Không có số BLPG1/VLGC mới mở được; Hormuz vẫn là rủi ro trực tiếp cho 2 VLGC chạy Trung Đông."
+   },
+   {
+    "seg": "Hàng rời Supramax/Handysize (13 tàu)",
+    "signal": "up",
+    "text": "Supramax/Ultramax Atlantic 31.500–39.000, Handysize 30.000–32.000 USD/ngày (Advanced W48), Pacific thấp hơn (14.000–19.000); TCE Baltic Handysize 19.571, Ultramax 22.979, gấp ~2 lần mốc PVT 2025 (Supramax 11.000–13.000, Handysize 9.000–12.000). Đường kỳ hạn 2027 vẫn thấp hơn spot (FFA Supramax 2027 ~16.300) và cầu Trung Quốc yếu."
+   }
+  ],
+  "headlines": [
+   {
+    "when": "27/11",
+    "tag": "Cước tàu dầu thô tuần 48",
+    "dir": "mixed",
+    "segs": [
+     "Aframax",
+     "VLCC",
+     "Suezmax"
+    ],
+    "title": "Affinity 27/11: Aframax tách hướng — TD7 UKC TCE 239.651 USD/ngày (214.162, +12%), TD19 Med 165.755 (152.102, +9%), nhưng TD25 USG–Cont 147.489 (188.145, −22%; TD25 mất 115 điểm WS đến thứ Tư); TD3C VLCC 1.101.386; BDTI 5.109 (+0,55%)",
+    "impact": "Đợt tăng USG tuần trước đã nguội dù sàn Bắc Âu/Med giữ nhờ hàng ngắn. Affinity: Aframax USG kỳ nghỉ Lễ Tạ ơn làm thị trường chậm, Suezmax ổn định. Số trên là TCE Baltic; Kpler tính theo USD/tấn thấy TD25 gấp đôi so tuần trước, khác phương pháp với TCE ngày. Với PVT: 4 Aframax hưởng mặt bằng cước, nhưng cước đã bắt đầu quay đầu ở tuyến Đại Tây Dương chính.",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     },
+     {
+      "t": "Kpler qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/dirty-freight-stabilises-as-the-market-seeks-a-new-equilibrium/"
+     }
+    ]
+   },
+   {
+    "when": "27/11",
+    "tag": "Cước tàu sản phẩm tuần 48",
+    "dir": "mixed",
+    "segs": [
+     "MR",
+     "LR1",
+     "LR2",
+     "Handy"
+    ],
+    "title": "Affinity 27/11: TC14 USG–UKC TCE 44.771 USD/ngày (23.650, +89%); 16 MR NWE được thuê trong 2 ngày, TC2 chốt WS 170; TC7 Singapore–ECA 32.806 (−22%); LR1 Naphtha Đông WS 425 (+125 điểm trong tuần); Handy 30kt WS 320, giảm 80 điểm so thứ Hai",
+    "impact": "MR Đại Tây Dương hồi sau khi chạm đáy; Kpler vẫn ghi TC14 thấp hơn 40% so đầu tháng (6,81 so 11,43 USD/tấn). Affinity: nếu LR1/LR2 tiếp tục tăng còn MR đứng yên, hàng có thể bị chia nhỏ thành MR. Handy yếu, triển vọng tuần tới 'bearish'. Với PVT: 8 tàu MR/sản phẩm hưởng số hồi, nhưng đà hồi chỉ một tuần và Handy bi quan.",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     },
+     {
+      "t": "Kpler qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/dirty-freight-stabilises-as-the-market-seeks-a-new-equilibrium/"
+     }
+    ]
+   },
+   {
+    "when": "29/11",
+    "tag": "Houthi – cảng Biển Đỏ",
+    "dir": "up",
+    "segs": [
+     "Aframax",
+     "Suezmax",
+     "VLCC"
+    ],
+    "title": "Houthi 29/11 dọa tấn công cảng Biển Đỏ của Ả Rập Xê Út gồm Jeddah, yêu cầu công ty vận tải rút tàu khỏi các cảng này, sau khi cáo buộc Riyadh đánh kho nhiên liệu Ras Isa (Hodeidah); liên quân cảnh báo sẽ có 'phản ứng quân sự' và coi Aden là lằn ranh đỏ",
+    "impact": "Kpler 28/11: dầu Yanbu–Đông đang rẻ hơn ~50% so với MEG–Đông và dòng Biển Đỏ/SUMED sang châu Âu đạt kỷ lục 1,3 triệu thùng/ngày (Aframax chở ~0,7). Đe dọa cảng Biển Đỏ đánh vào đúng đường vòng thay Hormuz. Liên quân nói chiến tranh có thể 'kết thúc ngày mai' nếu Houthi chấp nhận lộ trình LHQ, nhưng Houthi đã chiếm phần lớn bờ biển Biển Đỏ của Yemen từ mùa hè. Với PVT: tác động gián tiếp qua mặt bằng cước Aframax/Suezmax và phí bảo hiểm chiến tranh.",
+    "src": [
+     {
+      "t": "gCaptain (Reuters), 29/11",
+      "u": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/"
+     },
+     {
+      "t": "Al Jazeera, 29/11",
+      "u": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+     },
+     {
+      "t": "Kpler qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/dirty-freight-stabilises-as-the-market-seeks-a-new-equilibrium/"
+     }
+    ]
+   },
+   {
+    "when": "29/11",
+    "tag": "Hormuz – phong tỏa Mỹ và lượt tàu",
+    "dir": "mixed",
+    "segs": [
+     "VLCC",
+     "Aframax",
+     "MR",
+     "VLGC"
+    ],
+    "title": "Mỹ (CENTCOM) bắn tê liệt động cơ tàu Pacific Archer cờ Palau rời Bandar Abbas (Vịnh Oman, 29/11); cố vấn Iran nói sẽ giữ Hormuz đóng; trong khi Vortexa: lượt tàu dầu/LNG qua Hormuz >26/ngày (TB 7 ngày đến 19/11), tháng 10 <25 ở ≥2/3 số ngày",
+    "impact": "Phong tỏa cảng Iran của Mỹ tái áp từ tháng 7, thêm 'Task Force Iron Gate' (chặn hàng qua biên giới đất liền và Caspian) đầu tháng 11. Vortexa: VLCC/Suezmax giảm nhẹ, tàu nhỏ tăng, tàu sản phẩm đang được chuyển sang chở dầu thô; Iran mở rộng danh sách cấm tới cả tàu kéo. Lượt tàu nhích lên nhưng vẫn chưa bình thường (Signal: loadings Vịnh–Trung Quốc 25% thấp hơn 2025). Số Vortexa có thể bị chỉnh vì nhiễu tín hiệu. Với PVT: 2 VLGC chạy Trung Đông chịu rủi ro trực tiếp; không có tín hiệu bình thường hóa.",
+    "src": [
+     {
+      "t": "gCaptain (Reuters), 29/11",
+      "u": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+     },
+     {
+      "t": "gCaptain (Bloomberg/Vortexa), 26/11",
+      "u": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/"
+     },
+     {
+      "t": "Signal Group qua Hellenic Shipping News, 27/11",
+      "u": "https://www.hellenicshippingnews.com/vlcc-supply-builds-as-gulf-china-loadings-hold-steady/"
+     }
+    ]
+   },
+   {
+    "when": "28/11",
+    "tag": "Orderbook toàn ngành",
+    "dir": "down",
+    "segs": [
+     "Aframax",
+     "MR",
+     "VLGC",
+     "LPG",
+     "Supramax"
+    ],
+    "title": "Banchero Costa 28/11: orderbook cuối T10 kỷ lục 172,3 triệu CGT (5.488 tàu, +24% năm); % đội tàu: LPG 40,8%, tàu dầu thô 29,2% (từ 15,0%); giao 2027 52,0 và 2028 61,3 triệu CGT (đỉnh cũ 39,5 triệu năm 2011); 2026 ký 50,9 triệu CGT (+43,8%), Trung Quốc 73,5%",
+    "impact": "Số 2028 là vấn đề cho tái ký 2028 trở đi: tàu dầu thô giao 12% đội tàu năm 2028. Tàu hàng rời chỉ ~5% đội tàu mỗi năm 2027–2028 (nhẹ hơn nhiều). Banchero: tàu 20+ tuổi chiếm 33% Aframax và 18% VLCC; giá VLCC mới 131 triệu USD, VLCC 5 tuổi bằng 153% giá đóng mới. Với PVT: orderbook LPG 40,8% và tàu dầu thô 29,2% là rủi ro chu kỳ trung hạn; đội tàu cũ 17 tuổi của PVT ít bị thay thế bởi tàu mới trong 2026–2027 nhưng cước 2028 chịu áp lực.",
+    "src": [
+     {
+      "t": "Banchero Costa qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/"
+     }
+    ]
+   },
+   {
+    "when": "27/11",
+    "tag": "Dòng dầu thô và tàu VLCC",
+    "dir": "mixed",
+    "segs": [
+     "VLCC",
+     "Aframax",
+     "Suezmax"
+    ],
+    "title": "Signal 27/11: nguồn cung VLCC Vịnh–Trung Quốc 1–22/11 TB 93,2 tàu (+13,2% so T10); loadings 5,8 chuyến/ngày, thấp hơn 25% so 2025; USG–Trung Quốc chỉ 7 chuyến (T10: 13). Kpler: Aframax USG kỷ lục 2,6 triệu thùng/ngày tháng này, VLCC gần như rời USG",
+    "impact": "Cầu tàu lớn Vịnh–Trung Quốc yếu hơn năm ngoái; dòng Tây–Đông chỉ ~3 triệu thùng/ngày (thấp nhất), trong đó tàu cỡ vừa chở 52% (Kpler). Tức là cước cao dựa trên đường vòng và cung rút, không phải khối lượng. Kpler cho rằng chênh Aframax–Suezmax USG–UKC ~9,3 USD/thùng sẽ chuyển hàng sang Suezmax. Với PVT: Aframax tiếp tục được lợi từ dòng USG, nhưng phần phụ trội đang bị bào mòn.",
+    "src": [
+     {
+      "t": "Signal Group qua Hellenic Shipping News, 27/11",
+      "u": "https://www.hellenicshippingnews.com/vlcc-supply-builds-as-gulf-china-loadings-hold-steady/"
+     },
+     {
+      "t": "Kpler qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/dirty-freight-stabilises-as-the-market-seeks-a-new-equilibrium/"
+     }
+    ]
+   },
+   {
+    "when": "27/11",
+    "tag": "Hàng rời – BDI tuần 48",
+    "dir": "up",
+    "segs": [
+     "Supramax",
+     "Handysize"
+    ],
+    "title": "BDI 3.137 phiên 27/11 (−0,48% ngày, +8,25% tuần, phân vị 96 trong 5 năm); BCI 5.023 (+11,57%), BPI 2.315 (+8,18%), BSI 1.818 (+0,44%), BHSI 1.087 (+1,40%); Advanced: TCE Capesize 45.558, Kamsarmax 20.834, Ultramax 22.979, Handysize 19.571; Supramax Đại Tây Dương 31.500–39.000 USD/ngày",
+    "impact": "Đà tăng do Capesize/Panamax (quặng Tây Úc–Qingdao 15,80–16,50 USD/tấn). Supramax/Handysize châu Á yếu hơn Đại Tây Dương (Pacific Ultramax 14.000–19.000). Nhưng hot metal Trung Quốc 2,27 triệu tấn thấp nhất 8 tháng, giảm 7 tuần liên tiếp; thép thô T10 −1,6%. Với PVT: 13 tàu hàng rời chạy trên mốc 2025 gấp ~2 lần, nhưng đường kỳ hạn 2027 vẫn thấp hơn spot.",
+    "src": [
+     {
+      "t": "Hellenic Shipping News (Trading Economics), 28/11",
+      "u": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-on-friday-but-rises-4-6-this-week/"
+     },
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     },
+     {
+      "t": "Hellenic Shipping News (Trading Economics), 27/11",
+      "u": "https://www.hellenicshippingnews.com/iron-ore-slips-on-weak-fundamentals-3/"
+     },
+     {
+      "t": "Trading Economics, BDI 27/11",
+      "u": "https://tradingeconomics.com/commodity/baltic"
+     }
+    ]
+   },
+   {
+    "when": "28/11",
+    "tag": "Biển Đen – tàu ngũ cốc",
+    "dir": "up",
+    "segs": [
+     "Supramax",
+     "Handysize"
+    ],
+    "title": "Nga đánh 2 tàu ngũ cốc nước ngoài (MV Gladiator 50.000 tấn ngô, MV Virtuous Striker 54.000 tấn lúa mì, >100.000 tấn) rời Pivdennyi gần Odesa (Platts; Thủ tướng Ukraine xác nhận 26/11); Nga nói đánh tàu chở thiết bị quân sự",
+    "impact": "Chuyện cũ (tuần trước tàu chìm ngoài khơi Bulgaria) có diễn biến mới: cảng POC chào hàng đã mỏng, Platts nói chủ tàu khó chào lại, tăng rủi ro phí bảo hiểm chiến tranh và làm chậm việc khởi động lại xuất khẩu quy mô lớn của hành lang Ukraine. Với PVT: hàng rời Handysize/Supramax cùng cỡ được hỗ trợ nhẹ bởi cầu thay thế từ Đại Tây Dương, nhưng PVT không chạy Biển Đen.",
+    "src": [
+     {
+      "t": "Platts qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery/"
+     }
+    ]
+   },
+   {
+    "when": "27/11",
+    "tag": "Mua bán tàu cũ tuần 48",
+    "dir": "up",
+    "segs": [
+     "MR",
+     "Supramax",
+     "Handysize"
+    ],
+    "title": "Advanced W48 (27/11): MR2 Kobe & Tokyo (2009, Naikai, ~46.600 DWT) 27,5 triệu USD mỗi tàu (Virgen del Quinche 2010: 26 triệu); Lion: MR IDI (2007) + Kalinka (2008) 51 triệu cả cặp; Supramax Jin Bi (2012) 17,8 triệu, Super Rice (2013) thấp 19 triệu; Handysize Christina (2011) 11,55 triệu (sister bán 9,5 triệu hồi T7)",
+    "impact": "MR2 2009 (17 tuổi) 27,5 triệu so MR2 2007 (19 tuổi) 20,5 triệu tuần trước: tăng theo tuổi giảm; Advanced ghi MR 15 tuổi 33,5 triệu (không đổi), 10 tuổi 45,5 triệu. Handysize 2011 tăng ~2 triệu trong 4 tháng. Giá cao hơn tăng chi phí PVT mua tàu cũ (đội tàu bình quân ~17 tuổi, 2026 mới mua 3 tàu); mặt khác nâng giá trị tàu hiện hữu.",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     },
+     {
+      "t": "Lion Shipbrokers tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Lion-Weekly-Report-27-November-2026-W48.pdf"
+     }
+    ]
+   },
+   {
+    "when": "27/11",
+    "tag": "OPEC+ và giá dầu",
+    "dir": "mixed",
+    "segs": [
+     "Aframax",
+     "MR",
+     "VLCC"
+    ],
+    "title": "OPEC+ 'đồng ý nguyên tắc' giữ hạn mức Q1/2027 ở 31,01 triệu thùng/ngày (3 nguồn Reuters qua OilPrice 27/11, chưa có thông báo chính thức mở được); Iraq đòi hạn mức theo công suất 6 triệu thùng/ngày; Brent ~96 USD (ICE), Dated Brent ~100",
+    "impact": "Giữ nguyên hạn mức nghĩa là không thêm hàng; Brent cao và biên lọc dầu giảm làm cầu dầu sản phẩm yếu (Gibson 21/11). OilPrice nêu thặng dư dự báo 'ngày càng khó xảy ra'. Với PVT: không tác động trực tiếp; kịch bản nền cho cước dầu thô nội địa/quốc tế. Chưa kiểm chứng kết quả họp 29/11.",
+    "src": [
+     {
+      "t": "OilPrice, 27/11",
+      "u": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota"
+     },
+     {
+      "t": "OilPrice, 27/11",
+      "u": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html"
+     }
+    ]
+   }
+  ],
+  "news": [
+   {
+    "tag": "Chu kỳ giá tàu và orderbook",
+    "title": "Orderbook kỷ lục đối đầu giá tàu cũ vẫn tăng: bài kiểm tra cho 2028",
+    "text": "Banchero Costa 28/11: orderbook 172,3 triệu CGT (kỷ lục từ 2007–08 là 131,6 triệu), tàu dầu thô 29,2% đội tàu (cuối 2025: 15,0%), LPG 40,8%, tàu hàng rời + tàu dầu gộp 19,7% (cao nhất từ 2011). Lịch giao 2028 61,3 triệu CGT bằng 1,55 lần đỉnh cũ 2011 (39,5). Giá tàu cũ chưa phản ánh: MR2 2009 27,5 triệu, Supramax 2012 17,8 triệu, Handysize 2011 11,55 triệu; Advanced giữ giá tàu mới VLCC 244 triệu, Aframax 5 năm 94 triệu, MR 5 năm 55,5 triệu (không đổi). Lịch sử: spike → orderbook → sập cước (mức giảm TB ~91%). Chủ tàu lớn chuyển vốn sang đóng mới, thời gian giao 33,6 tháng và 55% đơn 2026 giao từ 2029 nên đỉnh cung rơi vào 2028–2030, sau thời điểm PVT tái ký 2027.",
+    "impact": "Rủi ro chu kỳ nằm ở 2028+, không phải 2027. PVT không đóng mới nên không dính vào orderbook, nhưng cước tái ký 2028 chịu áp lực; PVT vẫn có lãi ở đáy 2016 và 2020.",
+    "src": [
+     {
+      "t": "Banchero Costa qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/"
+     },
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     }
+    ]
+   },
+   {
+    "tag": "Kịch bản Hormuz – Biển Đỏ",
+    "title": "Đường vòng qua Biển Đỏ thành điểm nghẽn mới: cước cao nhờ rủi ro, không phải khối lượng",
+    "text": "Hormuz: Mỹ phong tỏa cảng Iran từ tháng 7 và bắn tê liệt tàu Pacific Archer 29/11; Iran nói giữ eo đóng; Vortexa thấy lượt qua >26/ngày (T10 <25). Dầu Vùng Vịnh cuối T10 −27,6% (Banchero Costa 21/11). Hàng chuyển sang Yanbu (rẻ hơn ~50% so MEG–Đông, Kpler) và Biển Đỏ/SUMED sang châu Âu 1,3 triệu thùng/ngày; nay Houthi dọa cảng Jeddah/Biển Đỏ (29/11). Kịch bản bất lợi cho cước: Hormuz bình thường hóa, VLCC Vịnh–Trung Quốc 93,2 tàu (+13,2%) quay lại nhận hàng; kịch bản có lợi: tắc Yanbu/Jeddah làm kéo dài quãng đường thêm. Brent ~96 USD.",
+    "impact": "Tác động lên Aframax/MR của PVT qua mặt bằng cước và quãng đường; 2 VLGC Trung Đông rủi ro trực tiếp. Không có tín hiệu đàm phán Mỹ–Iran mới.",
+    "src": [
+     {
+      "t": "gCaptain (Reuters), 29/11",
+      "u": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+     },
+     {
+      "t": "gCaptain (Bloomberg/Vortexa), 26/11",
+      "u": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/"
+     },
+     {
+      "t": "gCaptain (Reuters), 29/11",
+      "u": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/"
+     },
+     {
+      "t": "Kpler qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/dirty-freight-stabilises-as-the-market-seeks-a-new-equilibrium/"
+     },
+     {
+      "t": "Signal Group qua Hellenic Shipping News, 27/11",
+      "u": "https://www.hellenicshippingnews.com/vlcc-supply-builds-as-gulf-china-loadings-hold-steady/"
+     }
+    ]
+   }
+  ],
+  "watch": [
+   "OPEC+ họp 29/11: chỉ có tin 'đồng ý nguyên tắc' giữ hạn mức Q1/2027 (OilPrice 27/11), chưa mở được thông báo chính thức: chưa kiểm chứng.",
+   "MEPC 85 (30/11–03/12): HSN 27/11 nói khung Net-Zero là gói chín nhất để thông qua nhưng phiên bất thường 04/12 'khó xảy ra'; theo dõi quyết định. Đội tàu PVT ~17 năm tuổi, CII là rủi ro tuổi tàu.",
+   "Tàu sân bay USS Theodore Roosevelt (30/11, Fox News qua bản tin trước) chưa xác nhận.",
+   "Ukraine đánh tàu Nga ở Benghazi (Libya, 22/11) 'không phối hợp với đối tác' (Zelenskiy 27/11, gCaptain 28/11); hạm đội Nga hướng Libya quay đầu (Moscow Times 27/11, nguồn ẩn danh): chưa tác động cước.",
+   "Tấn công lọc dầu Krasnodar 26/11 (Moscow Times) trang 404 khi mở, chưa kiểm chứng chi tiết; Nga gia hạn cấm xuất khẩu nhiên liệu phản lực đến 31/03/2027 (Moscow Times 27/11).",
+   "Houthi/Ả Rập Xê Út: chưa thấy xác nhận độc lập về đòn đánh Ras Isa (liên quân không xác nhận)."
+  ],
+  "gaps": [
+   "CHƯA XÁC MINH: ICIS/Odfjell/Stolt cước hóa chất mới (chỉ có snippet Odfjell Q3 từ tìm kiếm); BLPG1/VLGC tuần 27/11 (HSN LPG/LNG tuần 27/11 chưa tìm thấy); tin PVT/PVN tháng 11 (tìm tiếng Việt chỉ ra bài cũ hơn); UKMTO/JMIC trực tiếp; EIA tồn kho; Xclusiv/Intermodal/Banchero tuần 48 (chưa đăng lúc chạy); Hafnia/Star Bulk Q3; BCTC PVT; nhóm 9, 10, 13, 14 chỉ có truy vấn tìm kiếm, chưa mở bài gốc.",
+   "KHÔNG TRUY CẬP ĐƯỢC: balticexchange.com (lỗi lặp lại, bỏ qua); bài The Moscow Times về nhà máy lọc dầu Krasnodar 26/11 trả HTTP 404; kênh Splash247 bài lẻ không mở trực tiếp lần này.",
+   "KHÔNG CÓ MỚI / CHƯA PHÁT HÀNH: Fearnleys Weekly (thứ Tư 02/12); ENSO NOAA kỳ tới 10/12; EIA thứ Tư 02/12; báo cáo Baltic theo tuyến cho khí và hàng rời tuần 27/11 chưa tìm thấy ở nơi đăng lại (chỉ có Affinity cho tanker).",
+   "Lệch dữ liệu: HSN ghi BDI +4,6% tuần, Advanced/build.py +8,25% (so 20/11); Kpler TD25 'gấp đôi' (USD/tấn) trong khi Affinity TCE TD25 −22%; hai số khác phương pháp.",
+   "Kết quả tìm kiếm trả về nhiều bài cũ (2025 hoặc đầu 2026) cho nhóm 7, 9, 13, 14; không dùng.",
+   "Số 'Oil Glut' (OilPrice 27/11) không cho số tồn kho/IEA cụ thể; không dùng làm số liệu cung–cầu."
+  ],
+  "scoreManual": [
+   {
+    "key": "warrisk",
+    "name": "Phí bảo hiểm rủi ro chiến tranh qua Hormuz",
+    "value": "Chưa có báo giá phí bảo hiểm (số %). Bloomberg/Vortexa 26/11: chi phí vận chuyển và phí bảo hiểm phụ 'gần mức thời chiến'; lượt tàu dầu/LNG qua Hormuz >26/ngày (TB 7 ngày đến 19/11) so <25 ở ≥2/3 số ngày T10; Iran mở rộng danh sách tàu bị cấm tới cả tàu kéo. build.py: lượt tàu dầu Hormuz 7 ngày đến 22/11 chỉ 0,3 so ~48,8 mức nền.",
+    "asof": "2026-11-29",
+    "status": "green",
+    "rule": "Xanh: vẫn cao (gián đoạn kéo dài) · Đỏ: giảm về dưới 1%",
+    "why": "Không có tín hiệu giảm phí; phong tỏa Mỹ vẫn hiện (29/11).",
+    "src": [
+     {
+      "t": "gCaptain (Bloomberg/Vortexa), 26/11",
+      "u": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/"
+     },
+     {
+      "t": "gCaptain (Reuters), 29/11",
+      "u": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+     }
+    ]
+   },
+   {
+    "key": "talks",
+    "name": "Đàm phán Mỹ–Iran",
+    "value": "Không có tin đàm phán mới mở được. 29/11: cố vấn Iran nói sẽ giữ Hormuz đóng và phá phong tỏa; Mỹ bắn tê liệt tàu Pacific Archer; Task Force Iron Gate chặn đường bộ/Caspian (T11). Bối cảnh: Qatar trung gian (08/11), Iran đòi 7 điều kiện trước.",
+    "asof": "2026-11-29",
+    "status": "green",
+    "rule": "Xanh: bế tắc · Vàng: có lộ trình · Đỏ: thỏa thuận mở Hormuz",
+    "why": "Hạ từ Vàng xuống Xanh: không có lộ trình, hai bên leo thang biện pháp; bế tắc là kịch bản nền của luận điểm cước.",
+    "src": [
+     {
+      "t": "gCaptain (Reuters), 29/11",
+      "u": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+     }
+    ]
+   },
+   {
+    "key": "gulfflows",
+    "name": "Xuất khẩu dầu vùng Vịnh so với trước chiến tranh",
+    "value": "Signal 27/11: loadings VLCC Vịnh–Trung Quốc 5,8 chuyến/ngày (1–22/11), bằng T10 và thấp hơn 25% so 2025; nguồn cung VLCC 93,2 tàu (+13,2%). Kpler 28/11: MEG loadings TB 7,8 triệu thùng/ngày, dưới công suất đội tàu shuttle 8,3 lần đầu từ T7. Banchero Costa 21/11: dầu thô Vùng Vịnh 10 tháng −27,6%.",
+    "asof": "2026-11-27",
+    "status": "yellow",
+    "rule": "Xanh <60% · Vàng 60–90% · Đỏ >90% kèm lượt tàu qua Hormuz tăng",
+    "why": "Dòng dầu thô Vịnh phục hồi không đáng kể; rule vẫn Vàng (60–90%).",
+    "src": [
+     {
+      "t": "Signal Group qua Hellenic Shipping News, 27/11",
+      "u": "https://www.hellenicshippingnews.com/vlcc-supply-builds-as-gulf-china-loadings-hold-steady/"
+     },
+     {
+      "t": "Kpler qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/dirty-freight-stabilises-as-the-market-seeks-a-new-equilibrium/"
+     }
+    ]
+   },
+   {
+    "key": "orderbook",
+    "name": "Orderbook tàu dầu / đội tàu (DWT)",
+    "value": "Banchero Costa 28/11: tàu dầu thô 29,2% đội tàu (từ 15,0%), LPG 40,8%, tàu hàng rời + tàu dầu 19,7%; tổng 172,3 triệu CGT, kỷ lục. Giao 2028: 61,3 triệu CGT. Trước đó: S&P CERA (07/11) tàu dầu 25,1% DWT; d'Amico (06/11) Handy/MR/LR1 16,2%.",
+    "asof": "2026-11-28",
+    "status": "red",
+    "rule": "Xanh <10% · Vàng 10–20% · Đỏ >20%",
+    "why": "Cả ba cách đo (CERA, d'Amico, Banchero Costa) đều trên ngưỡng Đỏ 20%.",
+    "src": [
+     {
+      "t": "Banchero Costa qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/"
+     }
+    ]
+   },
+   {
+    "key": "drysupply",
+    "name": "Cung – cầu hàng rời 2027",
+    "value": "BDI 27/11 3.137 (+8,25% tuần); BCI 5.023, BPI 2.315, BSI 1.818, BHSI 1.087. build.py: FFA Supramax 2027 thấp hơn spot (−32,5%). Banchero Costa: tàu hàng rời giao ~5% đội tàu mỗi năm 2027–2028; hot metal Trung Quốc 2,27 triệu tấn (thấp nhất 8 tháng, 7 tuần giảm), thép thô T10 −1,6%; nhập quặng T10 105,658 triệu tấn (−3,8% tháng, kết quả tìm kiếm).",
+    "asof": "2026-11-27",
+    "status": "yellow",
+    "rule": "Xanh: cầu > cung · Vàng: cân bằng · Đỏ: cung > cầu",
+    "why": "Hạ từ Đỏ xuống Vàng: spot mạnh, orderbook hàng rời nhẹ, nhưng cầu thép Trung Quốc yếu và FFA 2027 thấp hơn spot.",
+    "src": [
+     {
+      "t": "Hellenic Shipping News (Trading Economics), 28/11",
+      "u": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-on-friday-but-rises-4-6-this-week/"
+     },
+     {
+      "t": "Hellenic Shipping News (Trading Economics), 27/11",
+      "u": "https://www.hellenicshippingnews.com/iron-ore-slips-on-weak-fundamentals-3/"
+     },
+     {
+      "t": "Banchero Costa qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/"
+     }
+    ]
+   },
+   {
+    "key": "peers",
+    "name": "Ngày tàu đã ký trước của doanh nghiệp cùng ngành",
+    "value": "Mới 21/11: Frontline Q3 lãi 641,4 triệu USD, TCE spot VLCC 148.500, Suezmax 102.500, LR2/Aframax 67.800; ngày quý 4 đã ký cao kỷ lục nhưng TCE quý 4 sẽ thấp hơn mức đang ký (ngày chạy rỗng). | Mới: Odfjell Q3 (04/11) TCE 27.892, Q4 'thấp hơn đôi chút'; d'Amico Q3 (06/11): 63,2% ngày 9T đã ký ở 23.402 USD/ngày, orderbook Handy/MR/LR1 16,2%. Scorpio (28/10): quý 4 đã chốt LR2 181.000 USD/ngày (44% ngày), MR 56.000 (47%), Handymax 40.000 (37%), cao hơn nhiều so với 3/9 (MR 30.000, 79% ngày quý 3). Còn lại: INSW quý 4 ~37% ngày spot ở ~180.000 (16/10); DHT ~50% quý 4 ở 509.100 (12/10); NORDEN (21/10) nói tàu dầu ‘có thể gần đỉnh’. Sắp tới: NORDEN 29/10, TORM và Odfjell 4/11 Mới 30/10: NORDEN quý 3 nâng dự báo năm lên 200–250 triệu USD, ký thêm hợp đồng MR dài hạn. Mới 31/10: Capital CCEC quý 3 TCE đội khí 40.987 USD/ngày, LNG 83.862; spot LNG mềm hơn nửa đầu năm do giao tàu mới.",
+    "asof": "2026-11-21",
+    "status": "green",
+    "rule": "Xanh: giá ký trước > TB 5 năm · Đỏ: thấp hơn",
+    "why": "Giá đã chốt cho quý 4 vẫn trên TB 5 năm; nhưng Scorpio nhấn mạnh phụ thuộc diễn biến chiến tranh và đã bán đội tàu từ 99 xuống ~75. NORDEN 29/10 là mốc kiểm tra tiếp theo.",
+    "src": [
+     {
+      "t": "Baird Maritime (Odfjell), 05/11",
+      "u": "https://www.bairdmaritime.com/shipping/tankers/odfjell-third-quarter-profit-falls"
+     },
+     {
+      "t": "HSN (d'Amico), 06/11",
+      "u": "https://www.hellenicshippingnews.com/damico-international-shipping-s-a-delivered-strong-results-in-the-third-quarter-and-the-first-nine-months-of-2026/"
+     },
+     {
+      "t": "Hellenic Shipping News (NORDEN), 30/10",
+      "u": "https://www.hellenicshippingnews.com/norden-delivered-a-net-profit-of-usd-54-million-dkk-350-million-in-the-third-quarter-of-2026-supported-by-strong-markets-and-solid-underlying-operating-performance-across-dry-cargo-and-tankers/"
+     },
+     {
+      "t": "Capital Clean Energy Carriers qua Hellenic Shipping News, 31/10",
+      "u": "https://www.hellenicshippingnews.com/capital-clean-energy-carriers-corp-announces-third-quarter-2026-financial-results/"
+     },
+     {
+      "t": "HSN (Frontline), 21/11",
+      "u": "https://www.hellenicshippingnews.com/frontline-reports-third-quarter-profit-of-641-4-million/"
+     }
+    ]
+   },
+   {
+    "key": "dark",
+    "name": "Đội tàu bóng tối / tàu dầu toàn cầu",
+    "value": "Mới 20/11 (Reuters/gCaptain): Bộ Tài chính Mỹ gặp Singapore, Malaysia yêu cầu soát công ty bình phong Iran ở hàng hải, hàng không, mua sắm; STS dầu Iran ngoài khơi Malaysia/Singapore/Indonesia dưới giám sát; Malaysia đã giữ 2 tàu dầu từ tháng 2. | Mới 08/11: Trafigura, Vitol, Mercuria, ADNOC xin giấy phép Mỹ mua/thuê ~50 tàu bị trừng phạt; tính đến 04/11: 1.568 tàu bị Mỹ trừng phạt, 462 tàu dầu thô. 06/11: Mỹ trừng phạt thêm 5 tàu Cuba (trong đó LPG carrier Emilia, tàu hóa chất/SP Gloria C). Bổ sung: 'Arab dark fleet' gần 230 tàu (80% VLCC, 10% Aframax/LR2) thuộc/chịu kiểm soát doanh nghiệp quốc doanh vùng Vịnh, 70% tắt AIS ~12 ngày trong 3 tháng; khác với đội tàu bị trừng phạt. OFAC không thêm chỉ định sau 21/10; không có bắt giữ mới ở Baltic, nhưng Bộ Ngoại giao Nga 25/10 gọi việc EU bắt tàu là 'khiêu khích thù địch' và nói đang đáp trả. BRS (22/10): chỉ 148 tàu dầu biển sâu bị riêng Mỹ trừng phạt (2,5% đội tàu, 14 chiếc nằm im >3 tháng). Braemar: 170 VLCC bị Mỹ trừng phạt, chỉ 44 chiếc dưới 20 tuổi. Quy mô đội bóng tối giữ số cũ (Wright 1.600, TankerTrackers 1.480, Windward 1.100) Mới 31/10: Windward – 3 tàu Iran bị trừng phạt (kể cả 1 VLGC) tắt AIS ở vùng cáp ngầm Vịnh Oman; ghi nhận hành vi, không phải thay đổi quy mô đội tàu.",
+    "asof": "2026-11-20",
+    "status": "yellow",
+    "rule": "Xanh: ổn định hoặc tăng · Đỏ: giảm nhanh do gỡ trừng phạt",
+    "why": "Nếu Mỹ nới trừng phạt (Bộ trưởng Wright), một phần tàu có thể vào tuyến con thoi Hormuz và gây áp lực giảm cước; nhưng tàu vẫn bị EU/Anh trừng phạt và quá già.",
+    "src": [
+     {
+      "t": "gCaptain (Bloomberg), 08/11",
+      "u": "https://gcaptain.com/oil-traders-in-talks-with-us-to-get-sanctioned-ships-back-to-sea/"
+     },
+     {
+      "t": "gCaptain, 06/11 (Cuba)",
+      "u": "https://gcaptain.com/u-s-targets-cubas-oil-tanker-fleet-in-new-sanctions-crackdown/"
+     },
+     {
+      "t": "Hellenic Shipping News, 30/10",
+      "u": "https://www.hellenicshippingnews.com/how-a-new-arab-dark-fleet-keeps-hormuz-oil-flowing/"
+     },
+     {
+      "t": "Windward qua Hellenic Shipping News, 31/10",
+      "u": "https://www.hellenicshippingnews.com/sanctioned-iran-linked-tankers-went-dark-over-gulf-of-oman-cables-as-the-irgc-threatened-them/"
+     },
+     {
+      "t": "gCaptain (Reuters), 20/11",
+      "u": "https://gcaptain.com/us-treasury-presses-singapore-and-malaysia-on-iran-sanctions-compliance/"
+     }
+    ]
+   }
+  ],
+  "calendar": [
+   {
+    "date": "2026-10-09",
+    "end": "2026-12-07",
+    "event": "Sinopec Shanghai bảo dưỡng CDU 320.000 thùng/ngày",
+    "why": "Giảm nguồn xăng dầu Trung Quốc có thể xuất trong quý 4."
+   },
+   {
+    "date": "2026-11-01",
+    "end": "2026-11-30",
+    "tentative": true,
+    "event": "PetroChina chạy lại CDU 200.000 thùng/ngày ở Dalian",
+    "why": "Thêm nhu cầu nhập dầu thô ~122.000–146.000 thùng/ngày qua cảng Xingang (Dalian)."
+   },
+   {
+    "date": "2026-11-30",
+    "end": "2026-12-01",
+    "event": "Xclusiv, Intermodal, Banchero Costa báo cáo tuần 48/49",
+    "why": "Giá tàu cũ, định hạn MR/Aframax mới (chưa đăng lúc chạy)."
+   },
+   {
+    "date": "2026-11-30",
+    "end": "2026-12-03",
+    "event": "IMO MEPC 85 (London)",
+    "why": "Khung Net-Zero, CII (19/21 đề xuất hiệu quả năng lượng là về CII): tuổi tàu bình quân PVT ~17."
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Nga: lệnh cấm xuất khẩu nhiên liệu phản lực gia hạn có hiệu lực đến 31/03/2027",
+    "why": "Hạn chế nguồn dầu sản phẩm Nga cho tàu MR/LR1."
+   },
+   {
+    "date": "2026-12-02",
+    "event": "Fearnleys Weekly tuần 49; EIA tồn kho dầu Mỹ",
+    "why": "Định hạn 1 năm Aframax/MR/Supramax; WTI–Brent."
+   },
+   {
+    "date": "2026-12-04",
+    "event": "IMO MEPC phiên bất thường 2: khung Net-Zero (nếu được nối lại, HSN gọi là khó xảy ra)",
+    "why": "Nếu không thông qua, cơ hội tiếp theo là MEPC 86 (10/2027)."
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Baltic Exchange báo cáo tuần theo tuyến (tanker, dry, gas); Affinity Tanker Weekly",
+    "why": "Cập nhật routes[]."
+   },
+   {
+    "date": "2026-12-10",
+    "event": "NOAA CPC cập nhật ENSO",
+    "why": "El Niño mạnh: rủi ro Panama (mớn nước) và cầu ngũ cốc."
+   },
+   {
+    "date": "2027-02-10",
+    "tentative": true,
+    "event": "Hết hạn thỏa thuận ngừng chiến thuế quan Mỹ–Trung (Banchero Costa)",
+    "why": "Thuế Section 301 đề xuất 25/11 (đến 20%) có thể làm giảm cầu đậu tương Mỹ–Trung Quốc."
+   }
+  ],
+  "routes": [
+   {
+    "route": "TD3C",
+    "desc": "VLCC 270k Trung Đông–Trung Quốc",
+    "seg": "VLCC",
+    "ws": "—",
+    "tce": 1101386,
+    "date": "2026-11-27",
+    "note": "Tăng nhẹ; Brazil–Đông chốt WS 270 trên 9 chào giá. Tuần trước 1.088.938 (1,1%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD7",
+    "desc": "Aframax 80k UKC–UKC",
+    "seg": "Aframax",
+    "ws": "—",
+    "tce": 239651,
+    "date": "2026-11-27",
+    "note": "WS 340 cuối tuần (khoảng +35 điểm từ thứ Sáu trước). Tuần trước 214.162 (11,9%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD19",
+    "desc": "Aframax 80k Med–Med",
+    "seg": "Aframax",
+    "ws": "—",
+    "tce": 165755,
+    "date": "2026-11-27",
+    "note": "WS 400 (cao nhất từ đầu tháng); đầu danh sách Med rất chặt. Tuần trước 152.102 (9,0%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD25",
+    "desc": "Aframax 70k USG–Cont",
+    "seg": "Aframax",
+    "ws": "—",
+    "tce": 147489,
+    "date": "2026-11-27",
+    "note": "Mất 115 điểm WS từ thứ Sáu trước đến thứ Tư (Lễ Tạ ơn). Tuần trước 188.145 (-21,6%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD26",
+    "desc": "Aframax 70k EC Mexico–USG",
+    "seg": "Aframax",
+    "ws": "—",
+    "tce": 318747,
+    "date": "2026-11-27",
+    "note": "Tuần trước 334.245 (-4,6%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD27",
+    "desc": "Aframax 130k Guyana–UKC",
+    "seg": "Suezmax",
+    "ws": "—",
+    "tce": 206473,
+    "date": "2026-11-27",
+    "note": "Tuần trước 177.037 (16,6%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD20",
+    "desc": "Suezmax 130k WAF–Cont",
+    "seg": "Suezmax",
+    "ws": "—",
+    "tce": 195742,
+    "date": "2026-11-27",
+    "note": "Tuần trước 182.348 (7,3%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD15",
+    "desc": "VLCC 260k WAF–Trung Quốc",
+    "seg": "VLCC",
+    "ws": "—",
+    "tce": 278975,
+    "date": "2026-11-27",
+    "note": "Tuần trước 282.130 (-1,1%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TD22",
+    "desc": "VLCC 270k USG–Trung Quốc",
+    "seg": "VLCC",
+    "ws": "—",
+    "tce": 269651,
+    "date": "2026-11-27",
+    "note": "Tuần trước 258.447 (4,3%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC1",
+    "desc": "LR2 75k Trung Đông–Nhật",
+    "seg": "LR2",
+    "ws": "—",
+    "tce": 310538,
+    "date": "2026-11-27",
+    "note": "Đại diện LR2 Vịnh; sát tuần trước. Tuần trước 308.433 (0,7%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC5",
+    "desc": "LR1 55k Trung Đông–Nhật",
+    "seg": "LR1",
+    "ws": "—",
+    "tce": 207155,
+    "date": "2026-11-27",
+    "note": "Naphtha Đông WS 425 (+125 điểm trong tuần). Tuần trước 205.643 (0,7%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC2",
+    "desc": "MR 37k Cont–USAC",
+    "seg": "MR",
+    "ws": "—",
+    "tce": 10694,
+    "date": "2026-11-27",
+    "note": "Chốt WS 170 sau khi chạm đáy; hàng còn tồn chuyển sang tuần mới. Tuần trước 10.511 (1,7%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC14",
+    "desc": "MR 38k USG–UKC",
+    "seg": "MR",
+    "ws": "—",
+    "tce": 44771,
+    "date": "2026-11-27",
+    "note": "16 MR NWE được thuê thứ Hai–Ba, hàng tiếp tục hút tàu. Tuần trước 23.650 (89,3%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC7",
+    "desc": "MR 30k Singapore–ECA",
+    "seg": "MR",
+    "ws": "—",
+    "tce": 32806,
+    "date": "2026-11-27",
+    "note": "Giảm tuần thứ hai liên tiếp. Tuần trước 42.012 (-21,9%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC6",
+    "desc": "MR 30k Algeria–Med",
+    "seg": "MR",
+    "ws": "—",
+    "tce": 52657,
+    "date": "2026-11-27",
+    "note": "Tuần trước 76.667 (-31,3%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC8",
+    "desc": "LR1 65k Trung Đông–UKC",
+    "seg": "LR1",
+    "ws": "—",
+    "tce": 222195,
+    "date": "2026-11-27",
+    "note": "Tuần trước 221.085 (0,5%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC17",
+    "desc": "MR 35k Trung Đông–Đông Phi",
+    "seg": "MR",
+    "ws": "—",
+    "tce": 118769,
+    "date": "2026-11-27",
+    "note": "Tuần trước 117.528 (1,1%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC20",
+    "desc": "LR2 90k Trung Đông–UKC",
+    "seg": "LR2",
+    "ws": "—",
+    "tce": 289732,
+    "date": "2026-11-27",
+    "note": "Tuần trước 286.931 (1,0%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   },
+   {
+    "route": "TC21",
+    "desc": "MR 38k USG–Caribs",
+    "seg": "MR",
+    "ws": "—",
+    "tce": 41191,
+    "date": "2026-11-27",
+    "note": "Tuần trước 19.603 (110,1%).",
+    "src": [
+     {
+      "t": "Affinity Tanker Weekly 27/11 (PDF, Baltic TCE)",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Affinity-Tanker-Weekly-27.11.2026-HSN.pdf"
+     }
+    ]
+   }
+  ],
+  "snp": [
+   {
+    "vessel": "Kobe & Tokyo",
+    "type": "MR2 sản phẩm ~46.600 DWT (2 tàu)",
+    "dwt": 46662,
+    "built": "2009",
+    "yard": "Naikai (Nhật Bản)",
+    "price": "27,5 triệu USD mỗi tàu",
+    "buyer": "Hy Lạp",
+    "note": "Tuổi 17, đúng dải PVT hay mua; Virgen del Quinche (2010, Iwagi) 26 triệu vài tuần trước; MR2 2007 (19 tuổi) 20,5 triệu tuần 47. Giao tàu đã hoàn tất.",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     }
+    ]
+   },
+   {
+    "vessel": "IDI & Kalinka",
+    "type": "MR ~46–47.000 DWT (cặp)",
+    "dwt": 46000,
+    "built": "2007/2008",
+    "yard": "Hyundai Mipo (Hàn Quốc) / Onomichi (Nhật Bản)",
+    "price": "51 triệu USD cả cặp (~25,5 triệu/tàu)",
+    "buyer": "Không công bố",
+    "note": "Tuổi 18–19, cao hơn dải PVT; giá/tàu thấp hơn MR2 2009 khoảng 2 triệu; thông tin 'understood'.",
+    "src": [
+     {
+      "t": "Lion Shipbrokers tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Lion-Weekly-Report-27-November-2026-W48.pdf"
+     }
+    ]
+   },
+   {
+    "vessel": "4 MR đóng mới bán lại YZJF2024-013 đến -016",
+    "type": "MR 50.000 DWT (4 tàu)",
+    "dwt": 50000,
+    "built": "Giao 11/2027–11/2028",
+    "yard": "Qidong Qianyao (Trung Quốc)",
+    "price": "50 triệu USD mỗi tàu",
+    "buyer": "Anh",
+    "note": "Giá tàu mới ~50 triệu so MR 5 năm 55,5 triệu (Advanced): chênh nhỏ; xác nhận nguồn cung MR 2027–2028.",
+    "src": [
+     {
+      "t": "Lion Shipbrokers tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Lion-Weekly-Report-27-November-2026-W48.pdf"
+     }
+    ]
+   },
+   {
+    "vessel": "Jin Bi",
+    "type": "Supramax 56.361 DWT",
+    "dwt": 56361,
+    "built": "2012",
+    "yard": "Jiangsu (Trung Quốc)",
+    "price": "17,8 triệu USD",
+    "buyer": "Không công bố",
+    "note": "Tuổi 14, đúng dải PVT; Super Rice (2013, có scrubber) thấp 19 triệu; sister Lila Frostburg (2013) bán 16 triệu hồi T7.",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     }
+    ]
+   },
+   {
+    "vessel": "Iseaco Grace",
+    "type": "Ultramax 61.683 DWT",
+    "dwt": 61683,
+    "built": "2011",
+    "yard": "Oshima (Nhật Bản)",
+    "price": "22,8 triệu USD",
+    "buyer": "Trung Đông",
+    "note": "Tuổi 15; Amis Wisdom VI (2011) bán ~22 triệu hồi T7 (cao hơn ~0,8 triệu).",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     }
+    ]
+   },
+   {
+    "vessel": "Christina",
+    "type": "Handysize 32.573 DWT",
+    "dwt": 32573,
+    "built": "2011",
+    "yard": "Jiangmen Nanyang (Trung Quốc)",
+    "price": "11,55 triệu USD",
+    "buyer": "Không công bố",
+    "note": "Tuổi 15; sister Bao Shine (2013) 13 triệu tháng trước, Seamec Gallant (2011) 9,5 triệu T7 (Lion: +2 triệu trong 4 tháng).",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     },
+     {
+      "t": "Lion Shipbrokers tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Lion-Weekly-Report-27-November-2026-W48.pdf"
+     }
+    ]
+   }
+  ],
+  "period": [
+   {
+    "vessel": "Kamsarmax giao Bắc Trung Quốc",
+    "type": "Kamsarmax",
+    "rate": "17.500 USD/ngày",
+    "period": "11–13 tháng",
+    "when": "2026-11-27",
+    "note": "Định hạn dài; thấp hơn TCE Baltic Kamsarmax spot 20.834.",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     }
+    ]
+   },
+   {
+    "vessel": "2 Ultramax châu Á",
+    "type": "Ultramax",
+    "rate": "103–104% BSI63",
+    "period": "8–13 tháng",
+    "when": "2026-11-27",
+    "note": "Theo chỉ số; phản ánh BSI mạnh hơn chuyến Pacific.",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     }
+    ]
+   },
+   {
+    "vessel": "Handysize giao Tây Phi",
+    "type": "Handysize",
+    "rate": "14.500 USD/ngày",
+    "period": "5–7 tháng",
+    "when": "2026-11-27",
+    "note": "So mốc PVT 2025 Handysize 9.000–12.000; spot Atlantic 30.000–32.000.",
+    "src": [
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     }
+    ]
+   }
+  ],
+  "supply": [
+   {
+    "topic": "Orderbook toàn ngành (Banchero Costa 28/11)",
+    "value": "172,3 triệu CGT / 5.488 tàu (+24% năm), kỷ lục; LPG 40,8%, tàu dầu thô 29,2%, container 40,3%, LNG 38,7% đội tàu",
+    "note": "Giao 2028 61,3 triệu CGT (đỉnh cũ 39,5 triệu); Trung Quốc 73,5% đơn T1–T10; thời gian giao TB 33,6 tháng; 55% đơn 2026 giao từ 2029. Phá dỡ hàng rời T1–T10 2,6 triệu DWT.",
+    "src": [
+     {
+      "t": "Banchero Costa qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/"
+     }
+    ]
+   },
+   {
+    "topic": "Phá dỡ (Lion, Advanced, Best Oasis 27/11)",
+    "value": "Lion: chỉ 1 giao dịch có giá (Cora, 7.065 ldt, 548 USD/LT); Advanced: tàu dầu Bangladesh 565, Ấn Độ 455, Pakistan 495, Thổ Nhĩ Kỳ 290 USD/ldt",
+    "note": "Best Oasis: thị trường Ấn Độ yếu thêm; Lion: Ấn Độ giảm chào 20 USD/LT, thép phẳng yếu. Cước cao làm tàu phá dỡ khan hiếm.",
+    "src": [
+     {
+      "t": "Lion Shipbrokers tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Lion-Weekly-Report-27-November-2026-W48.pdf"
+     },
+     {
+      "t": "Advanced Shipping & Trading tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-48.pdf"
+     },
+     {
+      "t": "GMS Week 48 qua Hellenic Shipping News, 27/11",
+      "u": "https://www.hellenicshippingnews.com/gms-week-48-the-price-of-standing-still/"
+     }
+    ]
+   },
+   {
+    "topic": "Đóng mới MR (Lion 27/11)",
+    "value": "4 MR 50.000 DWT bán lại 50 triệu/tàu, giao 11/2027–11/2028 (Qidong Qianyao)",
+    "note": "Hồ sơ: orderbook MR2 14,4% đội tàu (02/2026), ngưỡng cảnh báo 18%; chưa có số mới tuần này.",
+    "src": [
+     {
+      "t": "Lion Shipbrokers tuần 48 (PDF), 27/11",
+      "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Lion-Weekly-Report-27-November-2026-W48.pdf"
+     }
+    ]
+   }
+  ],
+  "flows": [
+   {
+    "topic": "Dòng dầu Vịnh/VLCC (Signal 27/11)",
+    "value": "Loadings Vịnh–Trung Quốc 5,8 chuyến/ngày, −25% so 2025; USG–Trung Quốc 7 chuyến (T10: 13); TD3C/TD22 tỷ lệ 4,21 (TB 12 tháng 2,89)",
+    "note": "VLCC nhiều hơn 13,2% so T10: áp lực lên cước VLCC; Aframax TD8 320.000 USD/ngày (TB tuần 47).",
+    "src": [
+     {
+      "t": "Signal Group qua Hellenic Shipping News, 27/11",
+      "u": "https://www.hellenicshippingnews.com/vlcc-supply-builds-as-gulf-china-loadings-hold-steady/"
+     }
+    ]
+   },
+   {
+    "topic": "Aframax USG và Biển Đỏ/SUMED (Kpler 28/11)",
+    "value": "Aframax USG loadings kỷ lục 2,6 triệu thùng/ngày; Biển Đỏ/SUMED sang châu Âu 1,3 triệu thùng/ngày (Aframax ~0,7); Yanbu–Đông rẻ hơn ~50% so MEG–Đông",
+    "note": "Iraq: Ceyhan có thể >500.000 thùng/ngày khi Kirkuk–Ceyhan chạy lại.",
+    "src": [
+     {
+      "t": "Kpler qua Hellenic Shipping News, 28/11",
+      "u": "https://www.hellenicshippingnews.com/dirty-freight-stabilises-as-the-market-seeks-a-new-equilibrium/"
+     }
+    ]
+   },
+   {
+    "topic": "Cầu thép/quặng Trung Quốc và Simandou",
+    "value": "Hot metal 2,27 triệu tấn (thấp nhất 8 tháng, 7 tuần giảm); thép thô T10 70,83 triệu tấn (−1,6%); quặng sắt tương lai <660 CNY/tấn; xuất khẩu quặng toàn cầu tuần +10,9% lên 35,26 triệu tấn",
+    "note": "Simandou: 22 triệu tấn đã xuất 2026, >5 triệu tấn/tháng từ T10; chuyến đầu đi châu Âu (79.081 tấn, Morebaya–Dunkirk) khởi hành 23/11; công suất mục tiêu 120 triệu tấn/năm.",
+    "src": [
+     {
+      "t": "Hellenic Shipping News (Trading Economics), 27/11",
+      "u": "https://www.hellenicshippingnews.com/iron-ore-slips-on-weak-fundamentals-3/"
+     },
+     {
+      "t": "gCaptain, 27/11",
+      "u": "https://gcaptain.com/rio-tinto-ships-first-ore-from-giant-simandou-mine-to-europe/"
+     }
+    ]
+   },
+   {
+    "topic": "Thương mại Mỹ–Trung và ngũ cốc (Platts 27/11)",
+    "value": "USTR đề xuất thuế Section 301 mới (đến 20%) với 14 thị trường 25/11; xuất khẩu đậu tương Mỹ–Trung MY2025/26 12,36 triệu tấn (−45,5%), cam kết MY2026/27 17,2 triệu tấn",
+    "note": "Rủi ro trả đũa đậu tương, thịt bò; ảnh hưởng cầu Supramax Mỹ Vịnh–Trung Quốc.",
+    "src": [
+     {
+      "t": "Hellenic Shipping News (Platts), 27/11",
+      "u": "https://www.hellenicshippingnews.com/us-traders-fear-proposed-tariffs-on-china-may-weigh-on-farm-trade/"
+     }
+    ]
+   },
+   {
+    "topic": "Nga: nhiên liệu phản lực (Moscow Times 27/11)",
+    "value": "Cấm xuất khẩu nhiên liệu phản lực gia hạn đến 31/03/2027; xăng hạn chế đến 01/2027",
+    "note": "Phó Thủ tướng Novak: thị trường nội địa 'khá căng', thiếu hụt bù bằng nhập khẩu.",
+    "src": [
+     {
+      "t": "The Moscow Times, 27/11",
+      "u": "https://www.themoscowtimes.com/2026/11/27/russia-extends-jet-fuel-export-ban-until-march-2027-a812395"
+     }
+    ]
+   }
+  ],
+  "regulation": [
+   {
+    "tag": "IMO",
+    "title": "MEPC 85 (30/11–03/12): khung Net-Zero và CII",
+    "text": "Hơn 120 chính phủ đàm phán khung Net-Zero (Nhật Bản chủ trì, Brazil, Canada, EC, Ireland, Na Uy, Trung Quốc hỗ trợ); Mỹ, Ả Rập Xê Út bị cô lập. Phiên bất thường 04/12 'khó xảy ra'. Trong 21 đề xuất hiệu quả năng lượng gửi MEPC 85, 19 đề xuất về CII.",
+    "impact": "Tàu 17 tuổi của PVT chịu CII từ năm thứ tư thực hiện; không có quyết định ngày hôm nay.",
+    "src": [
+     {
+      "t": "Hellenic Shipping News, 27/11",
+      "u": "https://www.hellenicshippingnews.com/frantic-back-room-haggling-as-climate-deal-for-global-shipping-goes-down-to-the-wire/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-11-23",
   "dataAsOf": "2026-11-20",
   "headline": "Thứ Hai 23/11: tuần 20/11 Aframax nổ ở Đại Tây Dương — TD25 USG–Cont TCE 188.145 USD/ngày, TD7 214.162 (+52%), TD19 152.102 (+77%), BDTI 5.081 (+13,34% tuần); MR rơi: TC14 23.650 (−50%), TC2 10.511 (−28%); Hormuz thêm 4 tàu dầu trúng đạn trong 3 ngày; BDI 2.898 (−2,75% tuần).",

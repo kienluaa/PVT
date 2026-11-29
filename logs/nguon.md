@@ -1,4 +1,5 @@
-# Sổ nguồn (cập nhật 2026-11-16 lần 1)
+# Sổ nguồn (cập nhật 2026-11-30 lần 1)
+Ghi chú 30/11: HSN/gCaptain/Splash feed OK (curl); Moscow Times/Kyiv Independent/Al Jazeera/OilPrice RSS OK; Splash bài lẻ không mở; Affinity PDF 27/11, Advanced W48, Lion W48 mở OK (curl + pdftotext); tradingeconomics BDI OK (27/11 = 3.137); Moscow Times bài Krasnodar 404; build.py chạy nền OK, pandas phải cài lại (python3 -m pip install pandas --break-system-packages).
 Ghi chú 16/11: HSN/gCaptain/splash247.com/feed (không www; www trả 403)/Moscow Times/Al Jazeera/OilPrice RSS OK; Splash bài lẻ vẫn 403 (Pyxis, BW LPG, UK sanctions); Affinity 13/11 PDF, Fearnleys W46 (Fearnleys-Weekly-Report-_-Fearnpulse-1.pdf), Advanced W46 mở OK; NOAA ENSO 12/11 OK; tradingeconomics BDI OK; build.py chạy nền OK.
 Ghi chú 09/11: HSN/gCaptain/Splash/Moscow Times/OilPrice/Al Jazeera feed OK; Splash bài lẻ vẫn 403; tradingeconomics BDI OK (06/11 = 2.805); Affinity PDF (tanker, TCE đủ tuyến) + Fearnleys W45 + Advanced W45 mở OK qua HSN; build.py chạy nền OK.
 Ghi chú 05/11: HSN/gCaptain/Splash(+tankers,dry)/Moscow Times/Al Jazeera/OilPrice feed OK (curl); Splash gas feed trả 0 mục; Splash bài lẻ vẫn 403; tradingeconomics BDI OK (04/11 = 2.694); build.py chạy nền ~vài phút, phiên 04/11 có trong data.js.
