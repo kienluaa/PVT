@@ -1,4 +1,546 @@
 window.REPORTS = [
+{
+ "date": "2026-12-21",
+ "dataAsOf": "2026-12-18",
+ "headline": "Thứ Hai 21/12 (cuối tuần, chưa có phiên Baltic mới; số liệu đến 18/12): Iran mở rộng tấn công sang khu chuyển tải STS ở Basra — 2 tàu dầu (SHT2, OPHELIA1) trúng drone ngày 20/12, IRGC tuyên bố giám sát 'gắt hơn' mọi tàu chuyển tải STS, Mỹ nói xuất khẩu dầu đường biển của Iran về 0. Biển Đen: Romania quy trách nhiệm Nga cho 3 vụ drone đánh tàu gần Sulina; IMO đếm >170 vụ tấn công tàu ở Biển Đen/Azov từ T7, nhiều hơn vùng Vịnh. Fearnleys tuần 51: VLGC còn 6,25 triệu USD/tháng (−550.000), LPG nhỏ đi ngang. Enterprise bỏ dự án cảng nước sâu SPOT ở Texas: chuyển tải dầu thô Mỹ bằng Aframax vẫn giữ nguyên.",
+ "summary": [
+  "Số liệu: build.py chạy lúc 01:03 (giờ VN), errors rỗng, không có phiên mới (cuối tuần): BDI 3.172 (18/12, Trading Economics khớp), BDTI 4.351, BCTI 2.750, BSI 1.908, BHSI 1.150. Brent 89,66 USD (Agora 17/12, −0,58% tuần) đến ~90 USD (Trading Economics); The National 19/12: Brent tăng ~5,5% trong tuần vì tấn công tàu.",
+  "Vùng Vịnh: Reuters (20/12) — drone đánh tàu SHT2 (cờ Marshall) ở khu chuyển tải STS cảng Basra, gãy ống khói; mảnh vỡ rơi xuống tàu OPHELIA1 (cờ Panama) neo gần đó; UKMTO ghi một tàu dầu trúng vật thể cách Al Faw 22,5 hải lý về phía nam. IRGC (19/12) nói tàu chuyển tải dầu thô STS sẽ bị 'giám sát tình báo gắt hơn'; chuyên gia Ian Ralby (The National): Iran đã đánh tàu STS bằng drone, không phải thủy lôi như Tehran nói. Mỹ: phong tỏa đưa xuất khẩu dầu đường biển của Iran từ ~2 triệu thùng/ngày về 0; Qatar nói vẫn đang hòa giải.",
+  "Biển Đen: Tổng thống Romania (19/12) nói drone đánh 3 tàu gần Sulina (tàu dầu/hóa chất Oris Sofi, GMA Sultan, Queen B II) bay từ Crimea; F-16 Romania bắn hạ 1 drone ngày 20/12. IMO: >170 vụ tấn công tàu ở Biển Đen/Azov từ T7 đến T12, 53 thuyền viên chết, so với 150 vụ ở vùng Vịnh cả năm. Ukraine đánh nhà máy lọc dầu Ilsky (19/12) và >20 đòn vào cầu Crimea (20/12), Kyiv nói giao thông vào Crimea dừng hoàn toàn.",
+  "LPG (Fearnleys tuần 51, 16/12, USD/tháng): VLGC 6,25 triệu (−550.000, ~205.600/ngày), LGC 4,25 triệu, MGC 2,4 triệu, Handy SR 20–22k 980.000 (~32.200/ngày), SR 6.500 cbm 570.000 (−10.000, ~18.750/ngày), coaster châu Âu 3.500–5.000 cbm 450.000 (−15.000). Propane Mont Belvieu 447,73 USD/tấn (−20,84), Saudi CP 730. Fearnleys: 19 chuyến spot ex Mỹ tháng 1 đã chốt, tàu cuối tháng 1 còn ít.",
+  "Cung cầu khác: Enterprise rút giấy phép cảng nước sâu SPOT (2 triệu thùng/ngày) ở Texas (17/12), nên VLCC Mỹ vẫn phải nạp qua chuyển tải bằng tàu nhỏ (~900 lần STS/năm mà SPOT lẽ ra thay thế). Lọc dầu châu Á: biên lọc dầu Singapore (dầu Dubai) chỉ 2,04 USD/thùng (11/12), cước Arab Light đến Singapore 29,08 USD/thùng (Argus), nhập sản phẩm sạch châu Á T12 ~5,99 triệu thùng/ngày, thấp hơn trước chiến tranh ~1 triệu."
+ ],
+ "pvt": [
+  {
+   "seg": "Dầu thô Aframax (4 tàu)",
+   "signal": "flat",
+   "text": "Chưa có phiên Baltic mới (TD7 272.195, TD25 164.381 tuần 18/12). Fearnleys 16/12: định hạn 1 năm Aframax 77.500 (không đổi), Caribs/USG 70k WS640 (−150), Bắc Phi/Euromed 80k WS475 (−105). Có hai điểm đỡ cầu: STS ở Basra/Fujairah bị đánh làm tàu ngại vào, và SPOT bị hủy nên chuyển tải bằng Aframax ở vịnh Mexico vẫn giữ nguyên."
+  },
+  {
+   "seg": "Dầu SP / MR (8 tàu)",
+   "signal": "flat",
+   "text": "Không có số tuần mới (TC7 56.532 tuần 18/12). Biên lọc dầu Singapore 2,04 USD/thùng và nhập sản phẩm sạch châu Á thấp hơn trước chiến tranh ~15%: cầu MR nội Á yếu về lượng, cước được đỡ bởi quãng đường và rủi ro. Fearnleys: giá đóng mới tàu sản phẩm 50k 49,5 triệu USD."
+  },
+  {
+   "seg": "Hóa chất (20 tàu)",
+   "signal": "na",
+   "text": "Không có số cước hóa chất công khai mới (ICIS/Stolt chưa xác minh). Rủi ro Biển Đen tăng: tàu dầu/hóa chất Oris Sofi cháy gần Sulina; tàu hóa chất nhỏ chạy Biển Đen/Danube phải chịu phí bảo hiểm cao hơn. IMO MSC 112 (14–18/12) sửa quy định tàu dùng nhiên liệu khí, không ảnh hưởng trực tiếp đội J19."
+  },
+  {
+   "seg": "LPG (22 tàu, trong đó 2 VLGC)",
+   "signal": "down",
+   "text": "Fearnleys 16/12: VLGC 6,25 triệu USD/tháng (−8%), vẫn gấp ~5 lần mốc TC 2025 (36.000–41.000/ngày). Tàu nhỏ đi ngang: SR 6.500 cbm ~18.750/ngày, coaster châu Âu 3.500–5.000 cbm ~14.800/ngày (đại diện, không phải châu Á) — cao hơn mốc PVT 2025 (6.000–10.000). Rủi ro an ninh với 2 VLGC: STS Basra bị đánh, Houthi đánh cơ sở LPG Jeddah."
+  },
+  {
+   "seg": "Hàng rời Supramax/Handysize (13 tàu)",
+   "signal": "down",
+   "text": "Không có phiên mới (BSI 1.908, BHSI 1.150 ngày 18/12). Fearnleys 16/12: định hạn 1 năm Supramax 58k 17.500, Handysize 38k 15.600, Ultramax 20.000 — thấp hơn spot. Giá tàu 10 tuổi: Ultramax 31,5 triệu, Handysize 24 triệu. CISA: thép TQ đầu T12 1,838 triệu tấn/ngày (+0,5%), tồn kho thép +2,2%."
+  }
+ ],
+ "headlines": [
+  {
+   "when": "20/12",
+   "tag": "Hormuz – STS",
+   "dir": "up",
+   "segs": [
+    "Aframax",
+    "VLCC",
+    "MR",
+    "VLGC"
+   ],
+   "title": "Drone đánh 2 tàu dầu SHT2 và OPHELIA1 trong khu chuyển tải STS cảng Basra (20/12), UKMTO ghi một tàu dầu trúng vật thể cách Al Faw 22,5 hải lý; IRGC tuyên bố 'giám sát tình báo gắt hơn' mọi tàu chuyển tải dầu thô STS, Mỹ nói xuất khẩu dầu đường biển của Iran đã về 0",
+   "impact": "STS là đường vòng giữ cho dầu vùng Vịnh tiếp tục chảy: tàu nhỏ chở dầu ra rồi chuyển sang tàu lớn ở Vịnh Oman, Fujairah, Basra. Nếu các khu này bị đánh thường xuyên, cung tàu hiệu dụng giảm và phí rủi ro tăng, cước tàu dầu được đỡ ngay cả khi cước Baltic đang giảm. Với PVT: hỗ trợ cước Aframax/MR quốc tế; rủi ro thuyền viên và rủi ro với 2 VLGC chạy Trung Đông tăng.",
+   "src": [
+    {
+     "t": "gCaptain (Reuters), 20/12",
+     "u": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+    },
+    {
+     "t": "The National, 20/12",
+     "u": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+    }
+   ]
+  },
+  {
+   "when": "20/12",
+   "tag": "Biển Đen",
+   "dir": "up",
+   "segs": [
+    "Hóa chất",
+    "MR",
+    "Handysize"
+   ],
+   "title": "Romania quy trách nhiệm Nga cho 3 vụ drone đánh tàu gần Sulina (tàu dầu/hóa chất Oris Sofi cháy, mất tích thuyền trưởng); IMO đếm >170 vụ tấn công tàu ở Biển Đen/Azov từ T7 đến T12, 53 người chết, so với 150 vụ ở vùng Vịnh cả năm; Ukraine đánh >20 đòn vào cầu Crimea, Kyiv nói giao thông vào Crimea dừng hẳn (20/12)",
+   "impact": "Biển Đen thành tuyến nguy hiểm nhất cho thuyền viên: phí bảo hiểm và yêu cầu hộ tống với tàu ghé Romania/Bulgaria/Danube tăng, tàu nhỏ (hóa chất, hàng rời Handysize) né tuyến. Kpler đã lùi kỳ vọng nối lại xuất ngũ cốc từ cảng Biển Đen sang quý 1/2027. Với PVT: không có tàu chạy Biển Đen; tác động gián tiếp qua cung tàu hóa chất nhỏ và hàng rời ở Địa Trung Hải.",
+   "src": [
+    {
+     "t": "Al Jazeera, 20/12",
+     "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea"
+    },
+    {
+     "t": "The Moscow Times (AFP), 20/12",
+     "u": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
+    }
+   ]
+  },
+  {
+   "when": "16/12",
+   "tag": "LPG – Fearnleys tuần 51",
+   "dir": "down",
+   "segs": [
+    "VLGC",
+    "LPG nhỏ"
+   ],
+   "title": "Fearnleys tuần 51: VLGC còn 6,25 triệu USD/tháng (−550.000, ~205.600/ngày), LGC 4,25 triệu, MGC 2,4 triệu đi ngang; tàu nhỏ: Handy SR 20–22k 980.000 (~32.200/ngày), SR 6.500 cbm 570.000 (−10.000), coaster châu Âu 3.500–5.000 cbm 450.000 (−15.000); propane Mont Belvieu 447,73 USD/tấn (−20,84)",
+   "impact": "VLGC chậm lại vì arb Mỹ–Á hẹp, nhưng Fearnleys đếm 19 chuyến spot ex Mỹ tháng 1 và tàu cho cuối tháng 1 còn ít, nên khả năng hồi lại. Phân khúc 3.500–6.500 cbm chỉ giảm nhẹ. Với PVT: mức coaster châu Âu (~14.800/ngày) và SR 6.500 cbm (~18.750/ngày) cao hơn mốc TC 2025 của tàu LPG nhỏ PVT (6.000–10.000), dù chỉ là số đại diện, không phải châu Á.",
+   "src": [
+    {
+     "t": "Fearnleys Weekly tuần 51 (PDF qua Hellenic Shipping News)",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Fearnleys-Weekly-Report-_-Fearnpulse.pdf"
+    }
+   ]
+  },
+  {
+   "when": "17/12",
+   "tag": "Dầu thô Mỹ – hạ tầng",
+   "dir": "up",
+   "segs": [
+    "Aframax",
+    "VLCC"
+   ],
+   "title": "Enterprise rút giấy phép MARAD cho cảng nước sâu SPOT ngoài khơi Texas (2 triệu thùng/ngày, +~50% năng lực xuất dầu thô Mỹ): VLCC ở vịnh Mexico vẫn phải nạp qua chuyển tải bằng Aframax/Suezmax (khoảng 900 lần STS/năm mà SPOT lẽ ra thay thế)",
+   "impact": "Cảng nước sâu nạp thẳng VLCC sẽ làm giảm nhu cầu Aframax chuyển tải ở Houston/Galveston; dự án bị hủy giữ nguyên nhu cầu này (TD25 USG–châu Âu và chuyển tải nội vùng). Với PVT: hỗ trợ cầu Aframax khu vực Đại Tây Dương về dài hạn, liên quan tàu PVT Poseidon chạy châu Âu.",
+   "src": [
+    {
+     "t": "The Maritime Executive, 17/12",
+     "u": "https://maritime-executive.com/article/enterprise-withdraws-its-marad-license-for-offshore-vlcc-terminal"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "tag": "Kịch bản Hormuz",
+   "title": "Iran chuyển mục tiêu sang các khu STS: đường vòng giữ dòng dầu chạy giờ cũng bị đánh",
+   "text": "Lượng dầu vùng Vịnh xuất ra gần mức trước chiến tranh chủ yếu nhờ STS (Fujairah, Vịnh Oman, Basra) và cảng Biển Đỏ của Ả Rập Xê Út. Tuần 14–20/12, cả hai đều bị đánh: Orbital ghi 14 tàu bị đánh trong 3 ngày 14–16/12 (Mooni ở khu STS Fujairah, VLCC Mulberry ở bắc vùng Vịnh, 3 thuyền viên mất tích), ngày 20/12 thêm SHT2 ở khu STS Basra; Houthi đánh cơ sở LPG Jeddah. IRGC nói sẽ giám sát tàu STS 'gắt hơn'. Mỹ nói xuất khẩu dầu đường biển của Iran về 0 (từ ~2 triệu thùng/ngày), và khoản tiền từ lô hàng bán trước chỉ đủ đến đầu 2027 (The National): động cơ để Iran gây sức ép tăng chứ không giảm. Qatar nói vẫn hòa giải nhưng không có lộ trình. Phía chi phí: cước Arab Light đến Singapore 29,08 USD/thùng (Argus), so với 3–5 USD trước chiến tranh, trong khi biên lọc dầu Singapore chỉ 2,04 USD/thùng (11/12) và nhập sản phẩm sạch châu Á thấp hơn trước chiến tranh ~1 triệu thùng/ngày: cước quá cao đang làm giảm cầu sản phẩm.",
+   "impact": "Với PVT: leo thang ở STS giữ cước tàu dầu cao nhưng tăng rủi ro an ninh cho 2 VLGC và nguồn dầu Kuwait cho Nghi Sơn; mặt trái là cước cao làm giảm lượng hàng sản phẩm nội Á mà MR của PVT chở.",
+   "src": [
+    {
+     "t": "gCaptain (Reuters), 20/12",
+     "u": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+    },
+    {
+     "t": "The National, 20/12",
+     "u": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+    },
+    {
+     "t": "The Maritime Executive (Orbital), 17/12",
+     "u": "https://maritime-executive.com/article/iranian-attacks-on-shipping-hit-record-levels"
+    },
+    {
+     "t": "Hydrocarbon Processing (Reuters column), 12/2026",
+     "u": "https://hydrocarbonprocessing.com/news/2026/12/asias-refiners-battle-for-profits-as-high-fuel-prices-cant-offset-costs/"
+    },
+    {
+     "t": "Hydrocarbon Processing (Kpler), 12/2026",
+     "u": "https://hydrocarbonprocessing.com/news/2026/12/asias-fuel-imports-remain-soft-is-weak-demand-replacing-supply-concerns/"
+    }
+   ]
+  },
+  {
+   "tag": "Chu kỳ giá tàu",
+   "title": "Aframax 10 tuổi đắt hơn tàu đóng mới: dấu hiệu quen thuộc của đỉnh chu kỳ",
+   "text": "Fearnleys tuần 51 (16/12): Aframax/LR2 10 tuổi 79 triệu USD, 5 tuổi 96,5 triệu, trong khi đóng mới Aframax 110k 74 triệu (giao 2029–2030). VLCC 10 tuổi 190 triệu so với đóng mới 130 triệu; Suezmax 10 tuổi 120 triệu so với 87 triệu. Tàu cũ đắt hơn tàu mới nghĩa là người mua đang trả cho cước của 2–3 năm tới, điều chỉ đúng nếu cước giữ cao đến khi tàu mới giao. Hàng rời không như vậy: Ultramax 10 tuổi 31,5 triệu, đóng mới 36,5 triệu; Handysize 10 tuổi 24 triệu. Định hạn 1 năm Fearnleys: Aframax 77.500 (không đổi), Suezmax 125.000 (−5.000), VLCC 167.500 (−2.500); Supramax 17.500, Handysize 15.600, Ultramax 20.000. Kpler (02/12): Supramax và Handysize 'đi xuống trong trung hạn' vào 2027 do tàu mới giao và cầu theo mùa yếu.",
+   "impact": "Với PVT: giá tàu cũ dầu/hóa chất ở mức cao làm việc mua tàu 10–16 tuổi đắt và tăng rủi ro mua đúng đỉnh (khớp với việc ban lãnh đạo hoãn mua tàu năm 2026); với hàng rời, giá tàu cũ thấp hơn đóng mới nhưng định hạn 1 năm 15.600–17.500 cho thấy mức tái ký 2027 chỉ ngang hoặc hơi cao hơn mốc TC 2025.",
+   "src": [
+    {
+     "t": "Fearnleys Weekly tuần 51 (PDF qua Hellenic Shipping News)",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Fearnleys-Weekly-Report-_-Fearnpulse.pdf"
+    },
+    {
+     "t": "Kpler, 02/12",
+     "u": "https://www.kpler.com/blog/end-year-push-to-give-way-to-seasonal-softness"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "Ả Rập Xê Út: liên quân nói sẽ đáp trả 'mạnh mẽ' vụ drone Houthi đánh cơ sở LPG Khazeen ở Jeddah (20/12), chưa có hành động cụ thể; rủi ro với tàu ghé cảng Biển Đỏ của Saudi (The Defense Post, 20/12).",
+  "Chưa rõ vụ UKMTO ghi (tàu dầu trúng vật thể cách Al Faw 22,5 hải lý về phía nam, 20/12) là SHT2 hay một vụ khác.",
+  "Đình chiến dịp lễ Nga–Ukraine 24–26/12 (Kremlin nói gồm Biển Đen): kiểm tra tấn công tàu gần Romania/Bulgaria có dừng không; Ukraine vẫn đánh cầu Crimea ngày 20/12.",
+  "Panama hạ mớn nước Neopanamax xuống 49 ft từ 27/12; WMO: El Niño mạnh nhất từ 1950, đỉnh T12–T1 (gCaptain 10/12).",
+  "Đình chiến thuế và phí cảng Mỹ–Trung hết hạn 09–10/01/2027; chưa có xác nhận gia hạn từ phía Trung Quốc.",
+  "MARAD (14/12) cấm tàu đóng ở nước bị Mỹ cấm vận vũ khí (thực chất là Trung Quốc) tham gia chương trình Tanker Security Program: thêm một dấu hiệu Mỹ phân biệt tàu đóng tại Trung Quốc.",
+  "PVTrans tự ước 2026 (hội nghị 17/12): doanh thu 21.000 tỷ đồng, lợi nhuận trước thuế 3.000 tỷ — số ước, chưa phải BCTC."
+ ],
+ "gaps": [
+  "CHƯA TỚI KỲ: không có phiên Baltic từ 18/12 (cuối tuần), phiên tới 21/12; Xclusiv, Intermodal, Banchero, VesselsValue tuần 51/52 chưa đăng lúc chạy (01:00 giờ VN thứ Hai); NOAA ENSO kỳ tới 14/01/2027; BCTC PVT quý 4 cuối T1/2027.",
+  "CHƯA XÁC MINH: ICIS/Stolt/Odfjell cước tàu hóa chất (tìm kiếm không ra số T12); tin lọc dầu/Dangote mới trong 72 giờ; dầu thô nhập Dung Quất/Nghi Sơn T12; ReCAAP/cướp biển T12 (file danh sách sự cố 2026 trả 404); tắc nghẽn cảng TQ và eo Bosphorus T12; kết quả mới của doanh nghiệp cùng ngành.",
+  "KHÔNG TRUY CẬP ĐƯỢC: StoneX South American Grain Report 16/12 (HTTP 403); recaap.org danh sách sự cố 2026 (HTTP 404); bài lẻ Splash247 và balticexchange.com bỏ qua (lỗi lặp lại ở các log trước).",
+  "Fearnleys tuần 51 là số ngày 16/12 (HSN đăng muộn, log hôm qua ghi chưa thấy); số LPG nhỏ châu Âu chỉ là đại diện, không có chỉ số LPG nhỏ châu Á công khai.",
+  "Brent lệch giữa các nguồn do khác thời điểm: Fearnleys spot 83,17 (16/12), Agora ICE 89,66 (17/12), Trading Economics ~90,0."
+ ],
+ "scoreManual": [
+  {
+   "key": "warrisk",
+   "name": "Phí bảo hiểm rủi ro chiến tranh qua Hormuz",
+   "value": "~7% giá trị tàu (McGill and Partners, 18/12), tăng từ ~5% vài tuần trước; từng có lúc 10%. Chiết khấu không khiếu nại giảm từ 50% xuống ~25%; khách quen có thể chỉ trả 1/4–1/3 mức niêm yết. Orbital: 15 tàu bị đánh 12–18/12.",
+   "asof": "2026-12-18",
+   "status": "green",
+   "rule": "Xanh: vẫn cao (gián đoạn kéo dài) · Đỏ: giảm về dưới 1%",
+   "why": "Phí tăng lại cùng làn sóng tấn công; xa ngưỡng Đỏ 1%.",
+   "src": [
+    {
+     "t": "gCaptain (Bloomberg), 18/12",
+     "u": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
+    },
+    {
+     "t": "gCaptain (Orbital/UKMTO), 18/12",
+     "u": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+    }
+   ]
+  },
+  {
+   "key": "talks",
+   "name": "Đàm phán Mỹ–Iran",
+   "value": "Không có đàm phán: Qatar nói vẫn hòa giải nhưng không có lộ trình; Mỹ nói phong tỏa đưa xuất khẩu dầu đường biển của Iran về 0 (từ ~2 triệu thùng/ngày); IRGC (19/12) tuyên bố giám sát 'gắt hơn' tàu chuyển tải STS, ngày 20/12 hai tàu bị drone đánh ở khu STS Basra.",
+   "asof": "2026-12-20",
+   "status": "green",
+   "rule": "Xanh: bế tắc · Vàng: có lộ trình · Đỏ: thỏa thuận mở Hormuz",
+   "why": "Leo thang và mở rộng sang STS, không có lộ trình đàm phán.",
+   "src": [
+    {
+     "t": "The National, 20/12",
+     "u": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+    },
+    {
+     "t": "gCaptain (Reuters), 20/12",
+     "u": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+    }
+   ]
+  },
+  {
+   "key": "gulfflows",
+   "name": "Xuất khẩu dầu vùng Vịnh so với trước chiến tranh",
+   "value": "Kpler: dầu Trung Đông ~23 triệu thùng/ngày đầu T12, gần mức trước chiến tranh; Goldman: xuất khẩu vùng Vịnh T11 >80% (giảm nhẹ so T10). Fujairah nạp 8,8 triệu thùng/ngày 1–16/12 (+11%); Saudi Biển Đỏ ~2,0 triệu thùng/ngày (−15%). Nhưng lượt tàu qua Hormuz vẫn thấp ~80% (UKMTO, 174 lượt/7 ngày). Mới 20/12: khu STS Basra bị drone đánh (SHT2, OPHELIA1); IRGC nhắm tàu STS — đường vòng giữ dòng dầu đang bị đe dọa.",
+   "asof": "2026-12-20",
+   "status": "yellow",
+   "rule": "Xanh <60% · Vàng 60–90% · Đỏ >90% kèm lượt tàu qua Hormuz tăng",
+   "why": "Lượng dầu tiến sát 90% nhưng qua đường vòng; lượt tàu qua Hormuz không tăng, nên chưa Đỏ.",
+   "src": [
+    {
+     "t": "gCaptain (Bloomberg), 18/12",
+     "u": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
+    },
+    {
+     "t": "Goldman Sachs (Reuters/SANA) qua HSN, 19/12",
+     "u": "https://www.hellenicshippingnews.com/goldman-sachs-predicts-oil-shipping-costs-will-remain-high-amid-u-s-iran-war/"
+    },
+    {
+     "t": "Signal Ocean qua Hellenic Shipping News, 19/12",
+     "u": "https://www.hellenicshippingnews.com/beyond-the-pipeline-fujairahs-observed-crude-loadings-reach-4-5-times-pipeline-capacity/"
+    },
+    {
+     "t": "gCaptain (Orbital/UKMTO), 18/12",
+     "u": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+    },
+    {
+     "t": "gCaptain (Reuters), 20/12",
+     "u": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+    }
+   ]
+  },
+  {
+   "key": "orderbook",
+   "name": "Orderbook tàu dầu / đội tàu (DWT)",
+   "value": "Không có số orderbook tổng mới. Giữ Banchero Costa 28/11: tàu dầu thô 29,2% đội tàu, LPG 40,8%. Đặt đóng mới tuần 51 (Advanced): Centrofin 6 tàu 74k (Titan Wind, 2029–2030), Andriaki 2 Suezmax 158k (Hengli), Shanghai Beihai JV 2 tàu 65k LNG DF; Hanwha 2 tàu khí 45.000 cbm (H1/2029). Clarksons: tàu Trung Quốc nhận ~29 tỷ USD đơn Hy Lạp năm 2026 (70%).",
+   "asof": "2026-12-18",
+   "status": "red",
+   "rule": "Xanh <10% · Vàng 10–20% · Đỏ >20%",
+   "why": "Orderbook tàu dầu thô và LPG vẫn trên ngưỡng 20%; đơn mới tiếp tục.",
+   "src": [
+    {
+     "t": "Advanced Shipping & Trading tuần 51 (PDF), 18/12",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/ADVANCED-MARKET-REPORT-WEEK-51.pdf"
+    },
+    {
+     "t": "Korea Times qua HSN, 18/12",
+     "u": "https://www.hellenicshippingnews.com/hanwha-ocean-returns-to-midsize-gas-carrier-market-after-22-years/"
+    },
+    {
+     "t": "Clarksons Hellas SnP Weekly 18/12 (PDF)",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Weekly-Sales-18th-December-2026.pdf"
+    },
+    {
+     "t": "Banchero Costa qua Hellenic Shipping News, 28/11",
+     "u": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/"
+    }
+   ]
+  },
+  {
+   "key": "drysupply",
+   "name": "Cung – cầu hàng rời 2027",
+   "value": "BDI 18/12 3.172 (phân vị 96,3); BSI 1.908, BHSI 1.150. Fearnleys 16/12: định hạn 1 năm Supramax 58k 17.500, Handysize 38k 15.600, Ultramax 20.000; FFA Supramax 2027 17.695 (−26,3% so định hạn Baltic). Kpler: Supramax/Handysize đi xuống trung hạn vào 2027. Cầu: CISA thép đầu T12 +0,5%, tồn kho thép +2,2%; than TQ T11 −8,6%.",
+   "asof": "2026-12-18",
+   "status": "yellow",
+   "rule": "Xanh: cầu > cung · Vàng: cân bằng · Đỏ: cung > cầu",
+   "why": "Clarksons nhìn 2027 cân bằng; FFA và định hạn mới xác nhận mức thấp hơn spot.",
+   "src": [
+    {
+     "t": "Fearnleys Weekly tuần 51 (PDF qua HSN)",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Fearnleys-Weekly-Report-_-Fearnpulse.pdf"
+    },
+    {
+     "t": "SteelOrbis, 18/12",
+     "u": "https://www.steelorbis.com/steel-news/latest-news/cisa-mills-daily-crude-steel-output-up-05-in-early-december-2026-stocks-up-22-1498891.htm"
+    },
+    {
+     "t": "Kpler, 02/12",
+     "u": "https://www.kpler.com/blog/end-year-push-to-give-way-to-seasonal-softness"
+    }
+   ]
+  },
+  {
+   "key": "peers",
+   "name": "Ngày tàu đã ký trước của doanh nghiệp cùng ngành",
+   "value": "Không có số mới từ 21/11. Giữ: Frontline Q3 TCE spot LR2/Aframax 67.800, ngày quý 4 đã ký cao kỷ lục; Hafnia (19/11) 74% ngày quý 4 ở 55.148, 2027 mới ký 20% ở 27.436; Scorpio quý 4 MR 56.000 (47% ngày); Odfjell Q3 TCE 27.892, Q4 'thấp hơn đôi chút'. Bổ sung 18/12: Precious Shipping mua 4 MR2 mới kèm định hạn 5 năm (Lion), cho thấy người thuê sẵn sàng khóa dài.",
+   "asof": "2026-11-21",
+   "status": "green",
+   "rule": "Xanh: giá ký trước > TB 5 năm · Đỏ: thấp hơn",
+   "why": "Giá ký quý 4 vẫn trên TB 5 năm; giá ký 2027 (Hafnia) bằng khoảng một nửa quý 4.",
+   "src": [
+    {
+     "t": "HSN (Frontline), 21/11",
+     "u": "https://www.hellenicshippingnews.com/frontline-reports-third-quarter-profit-of-641-4-million/"
+    },
+    {
+     "t": "Lion Shipbrokers tuần 51 (PDF), 18/12",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Lion-Weekly-Report-18-December-2026-W51-Christmas.pdf"
+    }
+   ]
+  },
+  {
+   "key": "dark",
+   "name": "Đội tàu bóng tối / tàu dầu toàn cầu",
+   "value": "Mới 17–19/12: EU gói 22 cấm dịch vụ cho tàu dầu/LNG bảo hiểm tại Nga, danh sách tàu bóng tối lên 735 (+74, gỡ 11), trừng phạt 2 công ty bảo hiểm (Chile, Comoros) và cảng St Petersburg Oil Terminal, Bukhta Sever; OFAC gỡ 9 tàu của mạng Babylon (19/12); Đức có thể lên tàu không hợp tác, châu Âu đã bắt >12 tàu năm 2026; Atalanta lên tàu MD Miranda không quốc tịch (16/12). Quy mô đội bóng tối giữ số cũ (Wright 1.600, TankerTrackers 1.480, Windward 1.100).",
+   "asof": "2026-12-19",
+   "status": "yellow",
+   "rule": "Xanh: ổn định hoặc tăng · Đỏ: giảm nhanh do gỡ trừng phạt",
+   "why": "EU siết mạnh trong khi Mỹ gỡ từng nhóm nhỏ; chưa có gỡ trừng phạt hàng loạt.",
+   "src": [
+    {
+     "t": "Hellenic Shipping News, EU gói 22, 19/12",
+     "u": "https://www.hellenicshippingnews.com/eu-targets-russian-tankers-and-shadow-fleet-in-new-adopted-package/"
+    },
+    {
+     "t": "gCaptain (Reuters), 19/12",
+     "u": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+    },
+    {
+     "t": "Baird Maritime (Reuters), 17/12",
+     "u": "https://www.bairdmaritime.com/security/incidents/piracy/germany-signals-tougher-line-with-potential-boardings-of-uncooperative-russian-shadow-fleet-ships"
+    },
+    {
+     "t": "gCaptain (EUNAVFOR), 18/12",
+     "u": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-21",
+   "end": "2026-12-22",
+   "tentative": true,
+   "event": "Xclusiv, Intermodal, Banchero Costa, VesselsValue tuần 51/52 (có thể lệch vì lễ)",
+   "why": "Định hạn MR/Aframax, giá tàu cũ: cập nhật period[], snp[]."
+  },
+  {
+   "date": "2026-12-23",
+   "tentative": true,
+   "event": "EIA tồn kho dầu Mỹ; Fearnleys Weekly tuần 52 (tuần 51 đã đăng, số 16/12)",
+   "why": "Tồn kho distillate/xăng ảnh hưởng crack và MR Atlantic."
+  },
+  {
+   "date": "2026-12-24",
+   "end": "2026-12-26",
+   "event": "Đình chiến dịp lễ Nga–Ukraine đợt 1 (Kremlin: gồm Biển Đen)",
+   "why": "Kiểm tra tấn công tàu ở Biển Đen/gần Romania có dừng không."
+  },
+  {
+   "date": "2026-12-24",
+   "tentative": true,
+   "event": "Baltic Exchange báo cáo tuần trước Giáng sinh; Affinity, Advanced, Lion",
+   "why": "Cập nhật routes[], BLPG1; thị trường mỏng dịp lễ."
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Panama hạ mớn nước Neopanamax xuống 49 ft",
+   "why": "El Niño khô hạn; ảnh hưởng tàu Mỹ–Á."
+  },
+  {
+   "date": "2026-12-31",
+   "end": "2027-01-02",
+   "event": "Đình chiến dịp lễ Nga–Ukraine đợt 2",
+   "why": "Biển Đen, nhà máy lọc dầu Nga."
+  },
+  {
+   "date": "2027-01-01",
+   "tentative": true,
+   "event": "Iran tuyên bố cấm 2 năm tàu ghé cảng Israel qua Hormuz (chưa kiểm chứng)",
+   "why": "Rủi ro với tàu có lịch ghé Israel."
+  },
+  {
+   "date": "2027-01-06",
+   "end": "2027-01-08",
+   "event": "Đình chiến dịp lễ Nga–Ukraine đợt 3",
+   "why": "Biển Đen."
+  },
+  {
+   "date": "2027-01-10",
+   "event": "Hết hạn đình chiến thuế Mỹ–Trung và tạm ngừng phí cảng hai chiều",
+   "why": "Trump nói sẽ gia hạn, TQ chưa xác nhận."
+  },
+  {
+   "date": "2027-01-14",
+   "event": "NOAA CPC cập nhật ENSO",
+   "why": "El Niño: Panama và cầu ngũ cốc 2027."
+  }
+ ],
+ "lpg": [
+  {
+   "topic": "Fearnleys tuần 51 (16/12) – VLGC/LGC/MGC",
+   "value": "VLGC 84k 6,25 triệu USD/tháng (−550.000, ~205.600/ngày); LGC 60k 4,25 triệu; MGC 38k 2,4 triệu (đi ngang)",
+   "note": "Thị trường chậm lại do arb Mỹ–Á; 19 chuyến spot ex Mỹ tháng 1 (6/13/0 theo từng 10 ngày), tàu cuối tháng 1 còn ít, khả năng hồi lại.",
+   "src": [
+    {
+     "t": "Fearnleys Weekly tuần 51 (PDF qua HSN)",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Fearnleys-Weekly-Report-_-Fearnpulse.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Fearnleys tuần 51 – tàu LPG nhỏ (đại diện)",
+   "value": "Handy SR 20–22k 980.000 USD/tháng (~32.200/ngày); ETH 8–12k 600.000 (−10.000); SR 6.500 cbm 570.000 (−10.000, ~18.750/ngày); coaster châu Âu 3.500–5.000 cbm 450.000 (−15.000, ~14.800/ngày)",
+   "note": "Đại diện cho phân khúc 20 tàu LPG nhỏ của PVT (mốc TC 2025: 6.000–10.000/ngày); số châu Âu, không phải châu Á.",
+   "src": [
+    {
+     "t": "Fearnleys Weekly tuần 51 (PDF qua HSN)",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Fearnleys-Weekly-Report-_-Fearnpulse.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Giá LPG FOB (16/12)",
+   "value": "Propane: Mont Belvieu 447,73 USD/tấn (−20,84), Saudi CP 730, Biển Bắc 698; butane Mont Belvieu 613,24 (−116,09), Saudi CP 790",
+   "note": "Chênh Saudi CP–Mont Belvieu propane ~282 USD/tấn, thuận cho hàng Mỹ đi châu Á nếu cước VLGC hạ.",
+   "src": [
+    {
+     "t": "Fearnleys Weekly tuần 51 (PDF qua HSN)",
+     "u": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Fearnleys-Weekly-Report-_-Fearnpulse.pdf"
+    }
+   ]
+  },
+  {
+   "topic": "Rủi ro an ninh với tàu LPG",
+   "value": "STS Basra bị đánh (20/12); drone Houthi đánh cơ sở LPG Khazeen ở Jeddah (20/12)",
+   "note": "Liên quân Saudi nói sẽ đáp trả; 2 VLGC của PVT chạy Trung Đông.",
+   "src": [
+    {
+     "t": "gCaptain (Reuters), 20/12",
+     "u": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+    },
+    {
+     "t": "The Defense Post, 20/12",
+     "u": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/"
+    }
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "topic": "Cảng nước sâu SPOT (Texas) bị hủy",
+   "value": "Enterprise rút giấy phép MARAD (17/12); dự án 2 triệu thùng/ngày",
+   "note": "VLCC ở vịnh Mexico tiếp tục nạp qua chuyển tải (~900 lần STS/năm); giữ cầu Aframax/Suezmax chuyển tải.",
+   "src": [
+    {
+     "t": "The Maritime Executive, 17/12",
+     "u": "https://maritime-executive.com/article/enterprise-withdraws-its-marad-license-for-offshore-vlcc-terminal"
+    }
+   ]
+  },
+  {
+   "topic": "Biên lọc dầu Singapore (dầu Dubai)",
+   "value": "2,04 USD/thùng (11/12); 2,54 (04/12); trước chiến tranh 3,36",
+   "note": "Cước Arab Light → Singapore 29,08 USD/thùng (Argus) so với 3–5 trước chiến tranh; nhà máy lọc dầu châu Á khó chuyển chi phí cước sang giá.",
+   "src": [
+    {
+     "t": "Hydrocarbon Processing (Reuters column)",
+     "u": "https://hydrocarbonprocessing.com/news/2026/12/asias-refiners-battle-for-profits-as-high-fuel-prices-cant-offset-costs/"
+    }
+   ]
+  },
+  {
+   "topic": "Nhập sản phẩm sạch (xăng dầu nhẹ và trung bình) châu Á",
+   "value": "~5,99 triệu thùng/ngày T12 (T11 6,14; T10 6,23); thấp hơn ~1 triệu so với 3 tháng trước chiến tranh",
+   "note": "Dầu thô đã về mức trước chiến tranh, sản phẩm thì chưa: cầu yếu vì giá cao, bất lợi cho lượng hàng MR nội Á.",
+   "src": [
+    {
+     "t": "Hydrocarbon Processing (Kpler)",
+     "u": "https://hydrocarbonprocessing.com/news/2026/12/asias-fuel-imports-remain-soft-is-weak-demand-replacing-supply-concerns/"
+    }
+   ]
+  },
+  {
+   "topic": "Thép Trung Quốc đầu T12",
+   "value": "CISA 1–10/12: 1,838 triệu tấn/ngày (+0,5% so cuối T11), tồn kho thép doanh nghiệp +2,2%",
+   "note": "Sản lượng đi ngang ở mức thấp; tồn quặng cảng cao nhất 2026 (đã nêu hôm trước) giữ cầu quặng thấp.",
+   "src": [
+    {
+     "t": "SteelOrbis, 18/12",
+     "u": "https://www.steelorbis.com/steel-news/latest-news/cisa-mills-daily-crude-steel-output-up-05-in-early-december-2026-stocks-up-22-1498891.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Biển Đen – tấn công tàu",
+   "value": ">170 vụ ở Biển Đen/Azov T7–T12, 53 người chết, 23 mất tích (IMO 03/12); thêm 3 tàu gần Sulina 19/12",
+   "note": "Romania nói drone bay từ Crimea; F-16 Romania bắn hạ 1 drone ngày 20/12.",
+   "src": [
+    {
+     "t": "Al Jazeera, 20/12",
+     "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea"
+    }
+   ]
+  }
+ ],
+ "regulation": [
+  {
+   "tag": "IMO",
+   "title": "MSC 112 (14–18/12): sửa quy định với tàu chở khí và tàu dùng nhiên liệu khí",
+   "text": "Sửa SOLAS Chương II-1 và Bộ luật IGF/IGC để làm rõ yêu cầu với tàu chở khí và tàu dùng nhiên liệu khí; khung thử nghiệm tàu tự hành; hướng dẫn ECDIS S-100.",
+   "impact": "Liên quan đội LPG về lâu dài (yêu cầu kỹ thuật khi đóng mới/hoán cải); không tác động cước ngắn hạn.",
+   "src": [
+    {
+     "t": "Hellenic Shipping News, 19/12",
+     "u": "https://www.hellenicshippingnews.com/imo-msc-112-regulatory-clarity-for-gas-as-cargo-and-fuel/"
+    }
+   ]
+  },
+  {
+   "tag": "Mỹ",
+   "title": "MARAD cấm tàu đóng tại nước bị Mỹ cấm vận vũ khí tham gia Tanker Security Program",
+   "text": "Có hiệu lực ngay (14/12); thực chất nhắm tàu đóng tại Trung Quốc; chương trình trợ cấp ~8 triệu USD/tàu/năm cho tối đa 10 tàu sản phẩm cờ Mỹ.",
+   "impact": "Ít tác động trực tiếp đến cước; thêm dấu hiệu chính sách Mỹ phân biệt tàu đóng tại Trung Quốc, có thể ảnh hưởng giá trị tàu đóng tại TQ ở thị trường thuê của Mỹ.",
+   "src": [
+    {
+     "t": "The Maritime Executive, 14/12",
+     "u": "https://maritime-executive.com/article/marad-bans-chinese-built-tankers-from-enrolling-in-tanker-security-program"
+    }
+   ]
+  }
+ ]
+},
  {
   "date": "2026-12-20",
   "dataAsOf": "2026-12-18",
